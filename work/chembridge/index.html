@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ChemBridge | CHAN Sing Yeung</title>
+    <meta
+      name="description"
+      content="I built a converter that takes a batch of chemical structures and returns validated records, structure drawings and a record of what failed."
+    />
+    <link
+      rel="canonical"
+      href="https://chansingyeungsunny.github.io/work/chembridge/"
+    />
+    <meta property="og:title" content="ChemBridge | CHAN Sing Yeung" />
+    <meta
+      property="og:description"
+      content="I built a converter that takes a batch of chemical structures and returns validated records, structure drawings and a record of what failed."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://chansingyeungsunny.github.io/work/chembridge/"
+    />
+    <meta
+      property="og:image"
+      content="https://chansingyeungsunny.github.io/assets/ili-seasons.png"
+    />
+    <meta name="theme-color" content="#103e3e" />
+    <link rel="icon" href="../../assets/icon.svg" />
+    <link rel="stylesheet" href="../../assets/site.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "url": "https://chansingyeungsunny.github.io/work/chembridge/",
+        "name": "ChemBridge | CHAN Sing Yeung",
+        "about": { "@id": "https://chansingyeungsunny.github.io/#sunny" }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <div class="wrap bar">
+        <a class="brand" href="../../index.html"
+          ><span class="seal" aria-hidden="true">S</span>Sunny Chan</a
+        >
+        <nav aria-label="Main">
+          <a href="../../index.html#works">Works</a
+          ><a href="../../index.html#writing">Writing</a
+          ><a href="../../index.html#experience">Experience</a
+          ><a href="../../index.html#awards">Awards</a
+          ><a href="../../cv/index.html">CV</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <article class="page">
+        <p class="kicker">Research assistantship · DSAIL</p>
+        <h1>ChemBridge</h1>
+        <p class="lead">
+          I built a converter that takes a batch of chemical structures and
+          returns validated records, structure drawings and a record of what
+          failed.
+        </p>
+        <p>
+          In Dr. Gang Liu’s DSAIL laboratory, I work on the data preparation
+          that comes before molecular modelling. ChemBridge brings several
+          common structure formats into one RDKit workflow.
+        </p>
+        <h2>How it works</h2>
+        <p>
+          A researcher can pass a table or structure file to the command line or
+          Streamlit app. The converter preserves source metadata, renders
+          structures and exports descriptors including molecular weight, LogP
+          and polar surface area.
+        </p>
+        <h2>Two validation cases</h2>
+        <p>
+          All 1,128 records in the ESOL example converted successfully. On the
+          BBBP example, 2,039 records converted and 11 failed. The error file
+          retains the original rows so a researcher can inspect those inputs
+          without repeating the successful conversions.
+        </p>
+        <h2>Project links</h2>
+        <div class="source">
+          <a
+            href="https://github.com/CHANSingYeungSunny/chem-structure-converter"
+            >Code and worked examples</a
+          >
+        </div>
+      </article>
+    </main>
+    <footer class="wrap foot">
+      <span>© 2026 CHAN Sing Yeung</span>
+      <nav aria-label="Social links">
+        <a href="https://github.com/CHANSingYeungSunny">GitHub</a
+        ><a href="https://www.linkedin.com/in/singyeungchansunny/">LinkedIn</a>
+      </nav>
+    </footer>
+  </body>
+</html>

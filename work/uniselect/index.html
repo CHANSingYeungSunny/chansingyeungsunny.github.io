@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UniSelect shopping assistant | CHAN Sing Yeung</title>
+    <meta
+      name="description"
+      content="I built the Java backend for a shopping assistant that streams answers and product suggestions while keeping each merchant’s data separate."
+    />
+    <link
+      rel="canonical"
+      href="https://chansingyeungsunny.github.io/work/uniselect/"
+    />
+    <meta
+      property="og:title"
+      content="UniSelect shopping assistant | CHAN Sing Yeung"
+    />
+    <meta
+      property="og:description"
+      content="I built the Java backend for a shopping assistant that streams answers and product suggestions while keeping each merchant’s data separate."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://chansingyeungsunny.github.io/work/uniselect/"
+    />
+    <meta
+      property="og:image"
+      content="https://chansingyeungsunny.github.io/assets/ili-seasons.png"
+    />
+    <meta name="theme-color" content="#103e3e" />
+    <link rel="icon" href="../../assets/icon.svg" />
+    <link rel="stylesheet" href="../../assets/site.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "url": "https://chansingyeungsunny.github.io/work/uniselect/",
+        "name": "UniSelect shopping assistant | CHAN Sing Yeung",
+        "about": { "@id": "https://chansingyeungsunny.github.io/#sunny" }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <div class="wrap bar">
+        <a class="brand" href="../../index.html"
+          ><span class="seal" aria-hidden="true">S</span>Sunny Chan</a
+        >
+        <nav aria-label="Main">
+          <a href="../../index.html#works">Works</a
+          ><a href="../../index.html#writing">Writing</a
+          ><a href="../../index.html#experience">Experience</a
+          ><a href="../../index.html#awards">Awards</a
+          ><a href="../../cv/index.html">CV</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <article class="page">
+        <p class="kicker">Backend lead · CityUHK internship</p>
+        <h1>UniSelect shopping assistant</h1>
+        <p class="lead">
+          I built the Java backend for a shopping assistant that streams answers
+          and product suggestions while keeping each merchant’s data separate.
+        </p>
+        <p>
+          During my internship in CityUHK’s Department of Marketing, I led
+          backend delivery for a multi-tenant customer service and shopping
+          guide under Prof. Zhilin Yang.
+        </p>
+        <h2>Request handling</h2>
+        <p>
+          The Spring Boot service combines retrieval over merchant knowledge
+          with live tool calls. Independent lookups run in parallel, and
+          server-sent events deliver the response as it arrives. Merchant and
+          session identifiers scope the conversation.
+        </p>
+        <h2>Public implementation</h2>
+        <p>
+          The repository includes an in-memory demonstration and tests for the
+          core request flow. It documents how the service handles retrieval,
+          streamed product cards, tenant boundaries and recommendation
+          telemetry.
+        </p>
+        <h2>Project links</h2>
+        <div class="source">
+          <a
+            href="https://github.com/CHANSingYeungSunny/uniselect-agent-backend"
+            >Backend and demo instructions</a
+          >
+        </div>
+      </article>
+    </main>
+    <footer class="wrap foot">
+      <span>© 2026 CHAN Sing Yeung</span>
+      <nav aria-label="Social links">
+        <a href="https://github.com/CHANSingYeungSunny">GitHub</a
+        ><a href="https://www.linkedin.com/in/singyeungchansunny/">LinkedIn</a>
+      </nav>
+    </footer>
+  </body>
+</html>
