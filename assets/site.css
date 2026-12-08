@@ -336,18 +336,24 @@ summary {
   border-bottom: 1px solid var(--line);
 }
 .thumb {
-  flex: 0 0 132px;
-  aspect-ratio: 1.8;
+  display: block;
+  min-width: 0;
+  width: 144px;
+  flex: 0 0 144px;
+  aspect-ratio: 16 / 9;
   border-radius: 5px;
   overflow: hidden;
   border: 1px solid var(--line);
   background: white;
 }
+.card > div {
+  min-width: 0;
+}
 .thumb img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 .card h3 {
   font: 600 1.32rem/1.2 var(--serif);
@@ -369,12 +375,22 @@ summary {
   font-size: 1.02rem;
   margin: 3px 0;
 }
+.media-list, .source {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.media-list li {
+  display: flex;
+  min-width: 0;
+}
 .media-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
 .media-list a {
+  width: 100%;
   background: #f0f4fa;
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -559,9 +575,9 @@ figcaption {
   }
   .cover img {
     height: auto;
-    aspect-ratio: 2.6;
+    aspect-ratio: 16 / 9;
     min-height: 0;
-    object-position: 50% 30%;
+    object-fit: contain;
   }
   .feature-body {
     padding: 15px 16px;
@@ -571,8 +587,7 @@ figcaption {
     padding: 10px 16px;
   }
   .thumb {
-    flex-basis: 81px;
-    aspect-ratio: 1.1;
+    flex-basis: 96px;
   }
   .card {
     gap: 12px;
