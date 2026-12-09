@@ -1,0 +1,118 @@
+.award-gallery {
+  min-width: 0;
+  margin: 0;
+  background: #fff9ed;
+}
+.gallery-track {
+  display: flex;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  background: #202239;
+}
+.award-gallery:has(.gallery-controls:not([hidden])) .gallery-track {
+  scrollbar-width: none;
+}
+.gallery-track figure {
+  flex: 0 0 100%;
+  min-width: 0;
+  scroll-snap-align: start;
+  margin: 0;
+  color: white;
+}
+.gallery-track img {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 0;
+}
+.gallery-track figcaption {
+  min-height: 3.35rem;
+  margin: 0;
+  padding: .6rem .75rem;
+  color: #fff9ed;
+  font-size: .85rem;
+  line-height: 1.4;
+}
+.gallery-controls {
+  display: flex;
+  gap: 3px;
+  align-items: stretch;
+  padding: 4px 7px;
+  border-top: 1px solid #eadcc8;
+}
+.gallery-controls button {
+  flex: 1 1 0;
+  min-height: 44px;
+  color: #534267;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  font: 600 .83rem/1.15 system-ui, sans-serif;
+}
+.gallery-controls button[aria-current="true"] {
+  background: #f0e7f6;
+  border-color: #d7c7e0;
+}
+.page .award-gallery {
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 1.3rem 0 2rem;
+  border: 1px solid #eadcc8;
+}
+.solar .spotlight .award-gallery {
+  border-right: 1px solid #eadcc8;
+}
+.solar .spotlight {
+  align-items: start;
+}
+@media (max-width: 730px) {
+  .solar .bar {
+    gap: 4px;
+    padding-block: 9px;
+  }
+  .solar .bar nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 4px;
+  }
+  .solar .bar nav a {
+    display: grid;
+    min-height: 44px;
+    place-items: center;
+    padding-inline: .22rem;
+  }
+  .solar .identity h1 {
+    font-size: clamp(1.48rem, 6vw, 2.05rem);
+    line-height: 1.06;
+  }
+  .solar .layout {
+    gap: 14px;
+    padding-top: 18px;
+  }
+  .solar .biography {
+    margin-bottom: 22px;
+    padding-top: 0;
+  }
+  .solar .spotlight {
+    grid-template-columns: minmax(0,1fr);
+    margin-top: 4px;
+  }
+  .solar .spotlight .award-gallery {
+    border-right: 0;
+  }
+  .solar .coverage a,
+  .solar .profiles a {
+    min-height: 44px;
+    align-items: center;
+    display: inline-flex;
+  }
+  .solar .preview-toggle {
+    min-height: 44px;
+    min-width: 48px;
+  }
+}

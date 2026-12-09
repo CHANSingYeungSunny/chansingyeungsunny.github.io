@@ -1,4 +1,4 @@
-const previews = [...document.querySelectorAll(".preview")];
+const previews = [...document.querySelectorAll(".preview[data-title]")];
 let active;
 
 function pauseActive() {

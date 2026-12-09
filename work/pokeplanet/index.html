@@ -24,7 +24,7 @@
       property="og:url"
     />
     <meta
-      content="https://chansingyeungsunny.github.io/assets/pokeplanet.webp"
+      content="https://chansingyeungsunny.github.io/assets/echoquest-podium-1440.webp"
       property="og:image"
     />
     <meta content="#283f62" name="theme-color" />
@@ -40,6 +40,7 @@
         "about": { "@id": "https://chansingyeungsunny.github.io/#sunny" }
       }
     </script>
+    <link rel="stylesheet" href="../../assets/gallery.css?v=89ad90544a" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -65,6 +66,41 @@
           First prize, international track of the 2025 Tencent Cloud EdgeOne
           Global Game Hackathon.
         </p>
+        <div class="award-gallery">
+          <div class="gallery-track" role="region" aria-label="PokePlanet award and press photos" tabindex="0">
+            <figure>
+              <img src="../../assets/echoquest-podium-720.webp" srcset="../../assets/echoquest-podium-720.webp 720w, ../../assets/echoquest-podium-1440.webp 1440w" sizes="(max-width: 730px) 92vw, 760px" width="720" height="480" fetchpriority="high" alt="Sunny Chan and EchoQuest holding the international track First Prize board at the Tencent Cloud Hackathon" />
+              <figcaption>EchoQuest receives first prize at the Tencent Cloud Hackathon.</figcaption>
+            </figure>
+            <figure>
+              <img src="../../assets/echoquest-ted-interview.webp" width="672" height="428" loading="lazy" alt="Sunny Chan discussing the hackathon in the CityUHK interview" />
+              <figcaption>Sunny Chan in CityUHK Digital Learning Magazine, Student Perspectives.</figcaption>
+            </figure>
+            <figure>
+              <img src="../../assets/pokeplanet.webp" width="800" height="450" loading="lazy" alt="The PokePlanet title screen with a panda and an illustrated world map" />
+              <figcaption>The PokePlanet title screen from the game built at the final.</figcaption>
+            </figure>
+          </div>
+          <div class="gallery-controls" role="group" aria-label="Choose a PokePlanet photo" hidden>
+            <button type="button" aria-current="true">Podium</button>
+            <button type="button">Interview</button>
+            <button type="button">Game cover</button>
+          </div>
+        </div>
+        <h2 id="illustrated-short">Illustrated short</h2>
+        <video
+          aria-label="Eight-second AI-animated short inspired by PokePlanet"
+          controls
+          height="720"
+          playsinline
+          poster="../../assets/pokeplanet-crane-poster.webp"
+          preload="none"
+          width="1280"
+        >
+          <source src="../../assets/pokeplanet-crane-short.mp4" type="video/mp4" />
+        </video>
+        <p class="caption">A crane lands in the rain, matches two feather tiles and takes flight over a restored wetland. AI animation made with Google Flow · 8 seconds, silent.</p>
+        <h2 id="gameplay">Competition gameplay</h2>
         <video
           aria-label="Twelve seconds of PokePlanet gameplay"
           controls=""
@@ -126,6 +162,7 @@
           >
         </p>
       </article>
+      <script src="../../assets/gallery.js?v=115a74c946" defer></script>
     </main>
     <footer class="wrap foot">
       <span>© 2026 CHAN Sing Yeung</span>

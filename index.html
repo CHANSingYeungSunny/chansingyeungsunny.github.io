@@ -6,7 +6,7 @@
     <meta content="width=device-width, initial-scale=1" name="viewport" />
     <title>CHAN Sing Yeung (Sunny Chan) | Research &amp; Engineering</title>
     <meta
-      content="Sunny Chan (陳勝陽), CityUHK engineering undergraduate and EchoQuest team lead. Tencent hackathon first prize, interviews, forecasting research and molecular data tools."
+      content="CHAN Sing Yeung (Sunny Chan, 陳勝陽) is a CityUHK engineering student and EchoQuest lead. Explore his Tencent hackathon win, research projects and CV."
       name="description"
     />
     <link href="https://chansingyeungsunny.github.io/" rel="canonical" />
@@ -15,7 +15,7 @@
       property="og:title"
     />
     <meta
-      content="Sunny Chan (陳勝陽), CityUHK engineering undergraduate and EchoQuest team lead. Tencent hackathon first prize, interviews, forecasting research and molecular data tools."
+      content="CHAN Sing Yeung (Sunny Chan, 陳勝陽) is a CityUHK engineering student and EchoQuest lead. Explore his Tencent hackathon win, research projects and CV."
       property="og:description"
     />
     <meta content="website" property="og:type" />
@@ -66,6 +66,7 @@
       }
     </script>
     <link href="assets/solar.css?v=c243116a37" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/gallery.css?v=89ad90544a" />
   </head>
   <body class="solar">
     <a class="skip" href="#main">Skip to content</a>
@@ -114,37 +115,37 @@
         </nav>
       </aside>
       <div class="notebook">
-        <div class="biography">
-          <p>
-            I’m CHAN Sing Yeung (Sunny), a Computer and Data Engineering undergraduate at
-            <a href="https://www.cityu.edu.hk/">City University of Hong Kong</a
-            >. I led <a href="work/pokeplanet/index.html">EchoQuest</a>, the
-            team that won the international track of the 2025 Tencent Cloud
-            EdgeOne Global Game Hackathon.
-          </p>
-          <p>
-            At DSAIL, I build molecular data tools with Dr. Gang Liu. For my
-            final year project with Prof. Kei Hang Katie Chan, I study how far
-            ahead we can forecast seasonal illness.
-          </p>
-        </div>
         <article class="spotlight">
-          <a class="cover" href="work/pokeplanet/index.html"
-            ><img
-              alt="PokePlanet title screen, with a panda and a map of animal habitats"
-              height="450"
-              fetchpriority="high" src="assets/pokeplanet.webp"
-              width="800"
-          /></a>
+          <div class="award-gallery">
+            <div class="gallery-track" role="region" aria-label="PokePlanet award and press photos" tabindex="0">
+              <figure>
+                <img src="assets/echoquest-podium-720.webp" srcset="assets/echoquest-podium-720.webp 720w, assets/echoquest-podium-1440.webp 1440w" sizes="(max-width: 730px) 92vw, 440px" width="720" height="480" fetchpriority="high" alt="Sunny Chan and EchoQuest holding the international track First Prize board at the Tencent Cloud Hackathon" />
+                <figcaption>EchoQuest receives first prize at the Tencent Cloud Hackathon.</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/echoquest-ted-interview.webp" width="672" height="428" loading="lazy" alt="Sunny Chan discussing the hackathon in the CityUHK interview" />
+                <figcaption>Sunny Chan in CityUHK Digital Learning Magazine, Student Perspectives.</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/pokeplanet.webp" width="800" height="450" loading="lazy" alt="The PokePlanet title screen with a panda and an illustrated world map" />
+                <figcaption>The PokePlanet title screen from the game built at the final.</figcaption>
+              </figure>
+            </div>
+            <div class="gallery-controls" role="group" aria-label="Choose a PokePlanet photo" hidden>
+              <button type="button" aria-current="true">Podium</button>
+              <button type="button">Interview</button>
+              <button type="button">Game cover</button>
+            </div>
+          </div>
           <div class="feature-body">
             <span class="award-label">First prize · International track</span>
-            <h2><a href="work/pokeplanet/index.html">PokePlanet</a></h2>
+            <h2><a href="work/pokeplanet/">PokePlanet</a></h2>
             <p class="event">Tencent Cloud EdgeOne Global Game Hackathon</p>
             <p>
               My teammates and I first met in person at the final. In 48 hours,
               we turned an idea about endangered species into a playable game.
             </p>
-            <a class="story" href="work/pokeplanet/index.html"
+            <a class="story" href="work/pokeplanet/"
               >Inside the project <span aria-hidden="true">›</span></a
             >
           </div>
@@ -162,6 +163,20 @@
             >
           </nav>
         </article>
+        <div class="biography">
+          <p>
+            I’m CHAN Sing Yeung (Sunny), a Computer and Data Engineering undergraduate at
+            <a href="https://www.cityu.edu.hk/">City University of Hong Kong</a
+            >. I led <a href="work/pokeplanet/">EchoQuest</a>, the
+            team that won the international track of the 2025 Tencent Cloud
+            EdgeOne Global Game Hackathon.
+          </p>
+          <p>
+            At DSAIL, I build molecular data tools with Dr. Gang Liu. For my
+            final year project with Prof. Kei Hang Katie Chan, I study how far
+            ahead we can forecast seasonal illness.
+          </p>
+        </div>
         <section class="journal" id="news">
           <h2>News</h2>
           <div class="updates">
@@ -231,8 +246,8 @@
           <div class="cards">
             <article class="card" data-category="Engineering" data-selected="true">
               <div class="preview" data-title="PokePlanet">
-                <img src="assets/gameplay.webp" width="640" height="360" alt="" loading="lazy" />
-                <video hidden muted loop playsinline preload="none" data-src="assets/pokeplanet-gameplay.mp4" aria-label="PokePlanet preview"></video>
+                <img src="assets/pokeplanet-crane-poster.webp" width="768" height="432" alt="A red-crowned crane spreads its wings above a restored wetland at dawn" loading="lazy" />
+                <video hidden muted playsinline preload="none" data-src="assets/pokeplanet-crane-short.mp4" aria-label="PokePlanet illustrated short"></video>
                 <button class="preview-toggle" type="button" aria-label="Play preview of PokePlanet" hidden>Play</button>
               </div>
               <div>
@@ -240,6 +255,7 @@
                 <h3><a href="work/pokeplanet/">PokePlanet</a></h3>
                 <p>A 48-hour Unity game about endangered species, built with Zhai
                   Ting and Wang Lei.</p>
+                <p class="preview-caption">AI-animated short · 8 seconds. <a href="work/pokeplanet/#gameplay">See the gameplay</a>.</p>
                 <ul class="work-links">
                   <li><a href="https://github.com/CHANSingYeungSunny/PokePlanet-EdgeOne">Game build</a></li>
                 </ul>
@@ -247,8 +263,8 @@
             </article>
             <article class="card" data-category="Research" data-selected="true">
               <div class="preview" data-title="Long-horizon illness forecasting">
-                <img src="assets/forecasting-scene.webp" width="640" height="360" alt="" loading="lazy" />
-                <video hidden muted loop playsinline preload="none" data-src="assets/forecasting-scene.mp4" aria-label="Long-horizon illness forecasting preview"></video>
+                <img src="assets/forecasting-illustrated-poster.webp" width="768" height="432" alt="An illustrated researcher opens a window over a harbor at sunrise" loading="lazy" />
+                <video hidden muted playsinline preload="none" data-src="assets/forecasting-illustrated-short.mp4" aria-label="Long-horizon illness forecasting illustrated short"></video>
                 <button class="preview-toggle" type="button" aria-label="Play preview of Long-horizon illness forecasting" hidden>Play</button>
               </div>
               <div>
@@ -256,16 +272,15 @@
                 <h3><a href="work/forecasting/">Long-horizon illness forecasting</a></h3>
                 <p>I evaluated 28 models on 966 weeks of US surveillance data to
                   study how far ahead they could predict seasonal peaks.</p>
+                <p class="preview-caption">AI-animated short · 8 seconds.</p>
                 <ul class="work-links">
                   <li><a href="https://github.com/CHANSingYeungSunny/FLUTE-Flu">Benchmark code</a></li>
                 </ul>
               </div>
             </article>
             <article class="card" data-category="Research" data-selected="true">
-              <div class="preview" data-title="ChemBridge">
-                <img src="assets/chembridge-scene.webp" width="640" height="360" alt="" loading="lazy" />
-                <video hidden muted loop playsinline preload="none" data-src="assets/chembridge-scene.mp4" aria-label="ChemBridge preview"></video>
-                <button class="preview-toggle" type="button" aria-label="Play preview of ChemBridge" hidden>Play</button>
+              <div class="preview">
+                <img src="assets/chembridge-scene.webp" width="640" height="360" alt="Illustration of a glowing molecular structure above a lab bench" loading="lazy" />
               </div>
               <div>
                 <small>DSAIL · Molecular informatics</small>
@@ -278,10 +293,8 @@
               </div>
             </article>
             <article class="card" data-category="Engineering" data-selected="true">
-              <div class="preview" data-title="Multimodal health monitoring">
-                <img src="assets/health-monitor-scene.webp" width="640" height="360" alt="" loading="lazy" />
-                <video hidden muted loop playsinline preload="none" data-src="assets/health-monitor-scene.mp4" aria-label="Multimodal health monitoring preview"></video>
-                <button class="preview-toggle" type="button" aria-label="Play preview of Multimodal health monitoring" hidden>Play</button>
+              <div class="preview">
+                <img src="assets/health-monitor-scene.webp" width="640" height="360" alt="Illustration of signals from a multimodal health monitoring station" loading="lazy" />
               </div>
               <div>
                 <small>Intel Cup · Honorable mention</small>
@@ -294,10 +307,8 @@
               </div>
             </article>
             <article class="card" data-category="Engineering" data-selected="false">
-              <div class="preview" data-title="UniSelect shopping assistant">
-                <img src="assets/uniselect-scene.webp" width="640" height="360" alt="" loading="lazy" />
-                <video hidden muted loop playsinline preload="none" data-src="assets/uniselect-scene.mp4" aria-label="UniSelect shopping assistant preview"></video>
-                <button class="preview-toggle" type="button" aria-label="Play preview of UniSelect shopping assistant" hidden>Play</button>
+              <div class="preview">
+                <img src="assets/uniselect-scene.webp" width="640" height="360" alt="Illustration of product recommendations above a Hong Kong market street" loading="lazy" />
               </div>
               <div>
                 <small>CityUHK · Backend lead</small>
@@ -310,10 +321,8 @@
               </div>
             </article>
             <article class="card" data-category="Research" data-selected="false">
-              <div class="preview" data-title="One molecule, eight representations">
-                <img src="assets/molecular-representations-scene.webp" width="640" height="360" alt="" loading="lazy" />
-                <video hidden muted loop playsinline preload="none" data-src="assets/molecular-representations-scene.mp4" aria-label="One molecule, eight representations preview"></video>
-                <button class="preview-toggle" type="button" aria-label="Play preview of One molecule, eight representations" hidden>Play</button>
+              <div class="preview">
+                <img src="assets/molecular-representations-scene.webp" width="640" height="360" alt="Illustration of one molecule represented as a 3D model and a line drawing" loading="lazy" />
               </div>
               <div>
                 <small>Independent benchmark</small>
@@ -326,10 +335,8 @@
               </div>
             </article>
             <article class="card" data-category="Engineering" data-selected="false">
-              <div class="preview" data-title="Market data and backtesting">
-                <img src="assets/backtesting-scene.webp" width="640" height="360" alt="" loading="lazy" />
-                <video hidden muted loop playsinline preload="none" data-src="assets/backtesting-scene.mp4" aria-label="Market data and backtesting preview"></video>
-                <button class="preview-toggle" type="button" aria-label="Play preview of Market data and backtesting" hidden>Play</button>
+              <div class="preview">
+                <img src="assets/backtesting-scene.webp" width="640" height="360" alt="Illustration of financial data crossing the Hong Kong skyline" loading="lazy" />
               </div>
               <div>
                 <small>ChainSec · Financial data</small>
@@ -343,7 +350,6 @@
               </div>
             </article>
           </div>
-        <p class="preview-caption">PokePlanet shows gameplay. The other previews are illustrated project introductions.</p>
         </section>
         <section class="journal" id="experience">
           <h2>Experience</h2>
@@ -445,7 +451,8 @@
         </section>
       </div>
       <script defer="" src="assets/works.js"></script>
-      <script src="assets/previews.js?v=98df3932ad" defer></script>
+      <script src="assets/previews.js?v=0188163614" defer></script>
+      <script src="assets/gallery.js?v=115a74c946" defer></script>
     </main>
     <footer class="wrap foot">
       <span>© 2026 CHAN Sing Yeung</span>
