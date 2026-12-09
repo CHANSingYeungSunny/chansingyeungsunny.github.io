@@ -9,6 +9,7 @@ body.solar {
 .solar .top {
   border-top-color: #9b6c59;
   position: relative;
+  z-index: 1;
   background: linear-gradient(90deg, #fffdf8, #f8f3ff 68%, #fff8ea);
 }
 .solar .bar {
@@ -151,8 +152,12 @@ body.solar {
   color: var(--muted);
 }
 @media (max-width: 730px) {
+  .solar .layout {
+    position: relative;
+  }
   .solar-art {
     position: absolute;
+    inset: 0 calc((100% - 100vw) / 2) auto;
     height: 600px;
     background:
       linear-gradient(0deg, #fffdfa 6%, transparent 67%),
