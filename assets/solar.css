@@ -1,0 +1,178 @@
+/* Homepage art and project previews. The project and award pages use site.css. */
+body.solar {
+  --ink: #292843;
+  --blue: #5b3f76;
+  --muted: #58536b;
+  --line: #ded8e6;
+  --paper: #fffdfa;
+}
+.solar .top {
+  border-top-color: #9b6c59;
+  position: relative;
+  background: linear-gradient(90deg, #fffdf8, #f8f3ff 68%, #fff8ea);
+}
+.solar .bar {
+  min-height: 69px;
+}
+.solar .monogram {
+  border-radius: 50%;
+  background: #5c416f;
+}
+.solar .layout {
+  isolation: isolate;
+}
+.solar-art {
+  position: fixed;
+  z-index: -1;
+  inset: 70px 0 auto;
+  height: min(840px, 75vw);
+  pointer-events: none;
+  background:
+    linear-gradient(0deg, #fffdfa 3%, transparent 43%),
+    linear-gradient(90deg, #fffdfa 4%, #fffdfae8 27%, #fffdfaa0 66%, #fffdfa5c),
+    url("solar-harbour.webp") right top / min(1200px, 100vw) auto no-repeat;
+}
+.identity {
+  border-radius: 16px;
+  padding: 16px;
+  margin-inline: -16px;
+  background: linear-gradient(140deg, #fffdfaeb, #fffdfa66);
+}
+.solar .portrait-box {
+  background: linear-gradient(135deg, #f4c785, #f8f1e9 45%, #c0b0dd);
+}
+.solar .identity h1 {
+  font-size: 2.3rem;
+}
+.name-note {
+  margin: 0 0 15px;
+  padding-left: 10px;
+  border-left: 2px solid #b98a57;
+  color: #664858;
+  font: 1rem/1.45 Georgia, serif;
+}
+.name-note span {
+  display: block;
+  font: .78rem/1.5 system-ui, sans-serif;
+  color: var(--muted);
+}
+.solar .profiles a::before {
+  content: none;
+}
+.profiles svg {
+  flex: 0 0 1.14em;
+  width: 1.14em;
+  height: 1.14em;
+  color: #775583;
+}
+.solar .biography {
+  max-width: 72ch;
+  padding: 3px 0 0;
+}
+.solar .spotlight {
+  background: #fff9ec;
+  box-shadow: 0 12px 42px #6a4d6020;
+}
+.solar .filters button[aria-pressed="true"] {
+  background: #eee5f8;
+  color: #543869;
+}
+.solar .cards {
+  display: grid;
+  gap: 13px;
+  border: 0;
+}
+.solar .card {
+  display: grid;
+  grid-template-columns: minmax(175px, 31%) minmax(0, 1fr);
+  gap: clamp(14px, 2.3vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #fffdfbec;
+  padding: 14px;
+}
+.solar .card h3 {
+  margin: 5px 0 7px;
+  font-size: clamp(1.3rem, 2.1vw, 1.65rem);
+}
+.solar .card small {
+  color: #6b4b77;
+}
+.work-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 15px;
+  margin: 11px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: .89rem;
+  font-weight: 650;
+}
+.preview {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #302d48;
+}
+.preview img,.preview video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.preview video {
+  position: absolute;
+  inset: 0;
+}
+.preview-toggle {
+  position: absolute;
+  z-index: 1;
+  right: 8px;
+  bottom: 8px;
+  min-height: 34px;
+  min-width: 36px;
+  padding: 4px 11px;
+  border: 1px solid #ffffff66;
+  border-radius: 20px;
+  background: #242139f2;
+  color: white;
+  font: 600 .8rem/1.4 system-ui, sans-serif;
+  cursor: pointer;
+}
+.preview-toggle:hover {
+  background: #4e3e69;
+}
+.preview-caption {
+  margin: 10px 0 0;
+  font-size: .85rem;
+  color: var(--muted);
+}
+@media (max-width: 730px) {
+  .solar-art {
+    position: absolute;
+    height: 600px;
+    background:
+      linear-gradient(0deg, #fffdfa 6%, transparent 67%),
+      linear-gradient(90deg, #fffdface, #fffdfaa0),
+      url("solar-harbour-small.webp") right top / auto 100% no-repeat;
+  }
+  .identity {
+    padding: 0;
+    margin: 0;
+  }
+  .name-note {
+    grid-column: 1 / -1;
+    margin: 3px 0 1px;
+  }
+}
+@media (max-width: 540px) {
+  .solar .card {
+    grid-template-columns: 1fr;
+  }
+  .preview img,.preview video {
+    height: 100%;
+  }
+}

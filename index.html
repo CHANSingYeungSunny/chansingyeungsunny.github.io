@@ -65,8 +65,9 @@
         "alternateName": ["CHAN Sing Yeung", "Sing Yeung Chan"]
       }
     </script>
+    <link href="assets/solar.css?v=c243116a37" rel="stylesheet" />
   </head>
-  <body>
+  <body class="solar">
     <a class="skip" href="#main">Skip to content</a>
     <header class="top">
       <div class="wrap bar">
@@ -83,6 +84,7 @@
       </div>
     </header>
     <main class="wrap layout" id="main">
+      <div class="solar-art" aria-hidden="true"></div>
       <aside class="identity">
         <div class="portrait-box">
           <img
@@ -94,19 +96,21 @@
           />
         </div>
         <div class="identity-copy">
-          <h1>Sunny Chan</h1>
+          <h1>CHAN Sing Yeung</h1>
           <p class="fullname">
-            CHAN Sing Yeung <span lang="zh-Hant">陳勝陽</span>
+            Sunny Chan <span lang="zh-Hant">陳勝陽</span>
           </p>
           <p class="degree">
             B.Eng. Computer and Data Engineering<br />City University of Hong
             Kong
           </p>
         </div>
+        <p class="name-note"><strong lang="zh-Hant">勝利的勝，太陽的陽</strong><span>Make things that shine brighter than the sun.</span></p>
         <nav aria-label="Profile links" class="profiles">
-          <a href="https://github.com/CHANSingYeungSunny">GitHub</a>
-          <a href="https://www.linkedin.com/in/singyeungchansunny/">LinkedIn</a>
-          <a href="cv/index.html">Curriculum vitae</a>
+          <a href="mailto:minesunnya@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Email</a>
+          <a href="https://github.com/CHANSingYeungSunny"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/singyeungchansunny/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v6m0-9v.1m4 2.9v6m0-3a2.5 2.5 0 0 1 5 0v3"/></svg>LinkedIn</a>
+          <a href="cv/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg>Curriculum vitae</a>
         </nav>
       </aside>
       <div class="notebook">
@@ -225,148 +229,121 @@
             </div>
           </div>
           <div class="cards">
-            <article
-              class="card"
-              data-category="Engineering"
-              data-selected="true"
-            >
-              <a
-                aria-hidden="true"
-                class="thumb"
-                href="work/pokeplanet/index.html"
-                tabindex="-1"
-                ><img alt="" width="144" height="81" loading="lazy" src="assets/gameplay-thumb.webp" /></a>
+            <article class="card" data-category="Engineering" data-selected="true">
+              <div class="preview" data-title="PokePlanet">
+                <img src="assets/gameplay.webp" width="640" height="360" alt="" loading="lazy" />
+                <video hidden muted loop playsinline preload="none" data-src="assets/pokeplanet-gameplay.mp4" aria-label="PokePlanet preview"></video>
+                <button class="preview-toggle" type="button" aria-label="Play preview of PokePlanet" hidden>Play</button>
+              </div>
               <div>
                 <small>International first prize · Team lead</small>
-                <h3><a href="work/pokeplanet/index.html">PokePlanet</a></h3>
-                <p>
-                  A 48-hour Unity game about endangered species, built with Zhai
-                  Ting and Wang Lei.
-                </p>
+                <h3><a href="work/pokeplanet/">PokePlanet</a></h3>
+                <p>A 48-hour Unity game about endangered species, built with Zhai
+                  Ting and Wang Lei.</p>
+                <ul class="work-links">
+                  <li><a href="https://github.com/CHANSingYeungSunny/PokePlanet-EdgeOne">Game build</a></li>
+                </ul>
               </div>
             </article>
             <article class="card" data-category="Research" data-selected="true">
-              <a
-                aria-hidden="true"
-                class="thumb"
-                href="work/forecasting/index.html"
-                tabindex="-1"
-                ><img alt="" width="144" height="78" loading="lazy" src="assets/ili-seasons-thumb.webp" /></a>
+              <div class="preview" data-title="Long-horizon illness forecasting">
+                <img src="assets/forecasting-scene.webp" width="640" height="360" alt="" loading="lazy" />
+                <video hidden muted loop playsinline preload="none" data-src="assets/forecasting-scene.mp4" aria-label="Long-horizon illness forecasting preview"></video>
+                <button class="preview-toggle" type="button" aria-label="Play preview of Long-horizon illness forecasting" hidden>Play</button>
+              </div>
               <div>
                 <small>Final year project · Forecasting</small>
-                <h3>
-                  <a href="work/forecasting/index.html"
-                    >Long-horizon illness forecasting</a
-                  >
-                </h3>
-                <p>
-                  I evaluated 28 models on 966 weeks of US surveillance data to
-                  study how far ahead they could predict seasonal peaks.
-                </p>
+                <h3><a href="work/forecasting/">Long-horizon illness forecasting</a></h3>
+                <p>I evaluated 28 models on 966 weeks of US surveillance data to
+                  study how far ahead they could predict seasonal peaks.</p>
+                <ul class="work-links">
+                  <li><a href="https://github.com/CHANSingYeungSunny/FLUTE-Flu">Benchmark code</a></li>
+                </ul>
               </div>
             </article>
             <article class="card" data-category="Research" data-selected="true">
-              <a
-                aria-hidden="true"
-                class="thumb"
-                href="work/chembridge/index.html"
-                tabindex="-1"
-                ><img alt="" width="144" height="108" loading="lazy" src="assets/chembridge-thumb.webp" /></a>
+              <div class="preview" data-title="ChemBridge">
+                <img src="assets/chembridge-scene.webp" width="640" height="360" alt="" loading="lazy" />
+                <video hidden muted loop playsinline preload="none" data-src="assets/chembridge-scene.mp4" aria-label="ChemBridge preview"></video>
+                <button class="preview-toggle" type="button" aria-label="Play preview of ChemBridge" hidden>Play</button>
+              </div>
               <div>
                 <small>DSAIL · Molecular informatics</small>
-                <h3><a href="work/chembridge/index.html">ChemBridge</a></h3>
-                <p>
-                  A molecular file converter that keeps a record of every
-                  structure it validates, renders or fails to parse.
-                </p>
+                <h3><a href="work/chembridge/">ChemBridge</a></h3>
+                <p>A molecular file converter that keeps a record of every
+                  structure it validates, renders or fails to parse.</p>
+                <ul class="work-links">
+                  <li><a href="https://github.com/CHANSingYeungSunny/chem-structure-converter">Source code</a></li>
+                </ul>
               </div>
             </article>
-            <article
-              class="card"
-              data-category="Engineering"
-              data-selected="true"
-            >
-              <a
-                aria-hidden="true"
-                class="thumb"
-                href="work/health-monitor/index.html"
-                tabindex="-1"
-                ><img alt="" width="144" height="86" loading="lazy" src="assets/intel-dashboard-thumb.webp" /></a>
+            <article class="card" data-category="Engineering" data-selected="true">
+              <div class="preview" data-title="Multimodal health monitoring">
+                <img src="assets/health-monitor-scene.webp" width="640" height="360" alt="" loading="lazy" />
+                <video hidden muted loop playsinline preload="none" data-src="assets/health-monitor-scene.mp4" aria-label="Multimodal health monitoring preview"></video>
+                <button class="preview-toggle" type="button" aria-label="Play preview of Multimodal health monitoring" hidden>Play</button>
+              </div>
               <div>
                 <small>Intel Cup · Honorable mention</small>
-                <h3>
-                  <a href="work/health-monitor/index.html"
-                    >Multimodal health monitoring</a
-                  >
-                </h3>
-                <p>
-                  Our Intel Cup prototype combines video, cough audio and
-                  physiological signals in a single monitoring dashboard.
-                </p>
+                <h3><a href="work/health-monitor/">Multimodal health monitoring</a></h3>
+                <p>Our Intel Cup prototype combines video, cough audio and
+                  physiological signals in a single monitoring dashboard.</p>
+                <ul class="work-links">
+                  <li><a href="https://github.com/CHANSingYeungSunny/Intel-Cup-Multimodal-Fusion-Layer">Fusion code</a></li>
+                </ul>
               </div>
             </article>
-            <article
-              class="card"
-              data-category="Engineering"
-              data-selected="false"
-            >
-              <a
-                aria-hidden="true"
-                class="thumb"
-                href="work/uniselect/index.html"
-                tabindex="-1"
-                ><img alt="" width="144" height="81" loading="lazy" src="assets/uniselect-thumb.webp" /></a>
+            <article class="card" data-category="Engineering" data-selected="false">
+              <div class="preview" data-title="UniSelect shopping assistant">
+                <img src="assets/uniselect-scene.webp" width="640" height="360" alt="" loading="lazy" />
+                <video hidden muted loop playsinline preload="none" data-src="assets/uniselect-scene.mp4" aria-label="UniSelect shopping assistant preview"></video>
+                <button class="preview-toggle" type="button" aria-label="Play preview of UniSelect shopping assistant" hidden>Play</button>
+              </div>
               <div>
                 <small>CityUHK · Backend lead</small>
-                <h3>
-                  <a href="work/uniselect/index.html"
-                    >UniSelect shopping assistant</a
-                  >
-                </h3>
-                <p>
-                  A Spring Boot assistant that streams product recommendations
-                  while keeping each merchant’s data separate.
-                </p>
+                <h3><a href="work/uniselect/">UniSelect shopping assistant</a></h3>
+                <p>A Spring Boot assistant that streams product recommendations
+                  while keeping each merchant’s data separate.</p>
+                <ul class="work-links">
+                  <li><a href="https://github.com/CHANSingYeungSunny/uniselect-agent-backend">Backend code</a></li>
+                </ul>
               </div>
             </article>
-            <article
-              class="card"
-              data-category="Research"
-              data-selected="false"
-            >
+            <article class="card" data-category="Research" data-selected="false">
+              <div class="preview" data-title="One molecule, eight representations">
+                <img src="assets/molecular-representations-scene.webp" width="640" height="360" alt="" loading="lazy" />
+                <video hidden muted loop playsinline preload="none" data-src="assets/molecular-representations-scene.mp4" aria-label="One molecule, eight representations preview"></video>
+                <button class="preview-toggle" type="button" aria-label="Play preview of One molecule, eight representations" hidden>Play</button>
+              </div>
               <div>
                 <small>Independent benchmark</small>
-                <h3>
-                  <a href="work/molecular-representations/index.html"
-                    >One molecule, eight representations</a
-                  >
-                </h3>
-                <p>
-                  I tested how changing the way a molecule is presented affects
-                  one language model’s answers to five chemistry tasks.
-                </p>
+                <h3><a href="work/molecular-representations/">One molecule, eight representations</a></h3>
+                <p>I tested how changing the way a molecule is presented affects
+                  one language model’s answers to five chemistry tasks.</p>
+                <ul class="work-links">
+                  <li><a href="https://github.com/CHANSingYeungSunny/Design-Molecule-Class">Benchmark code</a></li>
+                </ul>
               </div>
             </article>
-            <article
-              class="card"
-              data-category="Engineering"
-              data-selected="false"
-            >
+            <article class="card" data-category="Engineering" data-selected="false">
+              <div class="preview" data-title="Market data and backtesting">
+                <img src="assets/backtesting-scene.webp" width="640" height="360" alt="" loading="lazy" />
+                <video hidden muted loop playsinline preload="none" data-src="assets/backtesting-scene.mp4" aria-label="Market data and backtesting preview"></video>
+                <button class="preview-toggle" type="button" aria-label="Play preview of Market data and backtesting" hidden>Play</button>
+              </div>
               <div>
                 <small>ChainSec · Financial data</small>
-                <h3>
-                  <a href="work/backtesting/index.html"
-                    >Market data and backtesting</a
-                  >
-                </h3>
-                <p>
-                  I wrote Python pipelines to align financial data from
+                <h3><a href="work/backtesting/">Market data and backtesting</a></h3>
+                <p>I wrote Python pipelines to align financial data from
                   different sources and evaluate portfolio returns against a
-                  common benchmark.
-                </p>
+                  common benchmark.</p>
+                <ul class="work-links">
+                  <li><a href="https://github.com/CHANSingYeungSunny/Backtesting">Backtesting code</a></li>
+                </ul>
               </div>
             </article>
           </div>
+        <p class="preview-caption">PokePlanet shows gameplay. The other previews are illustrated project introductions.</p>
         </section>
         <section class="journal" id="experience">
           <h2>Experience</h2>
@@ -468,6 +445,7 @@
         </section>
       </div>
       <script defer="" src="assets/works.js"></script>
+      <script src="assets/previews.js?v=98df3932ad" defer></script>
     </main>
     <footer class="wrap foot">
       <span>© 2026 CHAN Sing Yeung</span>
