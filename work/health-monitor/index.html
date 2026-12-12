@@ -43,22 +43,37 @@
         "about": { "@id": "https://chansingyeungsunny.github.io/#sunny" }
       }
     </script>
+    <link rel="stylesheet" href="../../assets/navigation.css?v=d261e6b2e3" />
+    <script src="../../assets/navigation.js?v=606985f0c6" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-    <header class="top">
+    <header class="top site-header">
       <div class="wrap bar">
         <a class="brand" href="../../index.html"
           ><span aria-hidden="true" class="monogram">sc</span> Sunny Chan</a
         >
-        <nav aria-label="Main">
-          <a href="../../index.html#works">Work</a>
-          <a href="../../index.html#experience">Experience</a>
-          <a href="../../index.html#writing">Media</a>
-          <a href="../../index.html#awards">Awards</a>
-          <a href="../../cv/index.html">CV</a>
+        <nav aria-label="Main" class="header-nav">
+          <a href="../../#works">Work</a>
+          <a href="../../#experience">Experience</a>
+          <a href="../../#writing">Media</a>
+          <a href="../../#awards">Awards</a>
         </nav>
+        <details class="nav-menu">
+          <summary>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            Menu
+          </summary>
+          <nav aria-label="More pages" class="nav-popover">
+            <a class="nav-mobile" href="../../#works">Work</a>
+            <a class="nav-mobile" href="../../#experience">Experience</a>
+            <a class="nav-mobile" href="../../#writing">Media</a>
+            <a class="nav-mobile" href="../../#awards">Awards</a>
+            <a href="../../cv/index.html">CV</a>
+          </nav>
+        </details>
       </div>
+      <div class="reading-progress" aria-hidden="true"><span></span></div>
     </header>
     <main class="wrap" id="main">
       <article class="page">
@@ -73,6 +88,19 @@
           agent layer. Prof. Chak Chung Ray Cheung supervised the team. The
           project received an Honorable Mention in July 2026.
         </p>
+        <h2>Illustrated preview</h2>
+        <video
+          aria-label="Multimodal health monitoring illustrated preview"
+          controls
+          height="432"
+          playsinline
+          poster="../../assets/health-monitor-showcase-poster.webp"
+          preload="none"
+          width="768"
+        >
+          <source src="../../assets/health-monitor-showcase.mp4" type="video/mp4" />
+        </video>
+        <p class="caption">Different measurements come into view as separate signals and are brought together on one dashboard.</p>
         <h2>From signals to a dashboard</h2>
         <p>
           Separate encoders process the inputs before a Transformer combines

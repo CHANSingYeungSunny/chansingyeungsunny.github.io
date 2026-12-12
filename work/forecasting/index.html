@@ -43,22 +43,37 @@
         "about": { "@id": "https://chansingyeungsunny.github.io/#sunny" }
       }
     </script>
+    <link rel="stylesheet" href="../../assets/navigation.css?v=d261e6b2e3" />
+    <script src="../../assets/navigation.js?v=606985f0c6" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-    <header class="top">
+    <header class="top site-header">
       <div class="wrap bar">
         <a class="brand" href="../../index.html"
           ><span aria-hidden="true" class="monogram">sc</span> Sunny Chan</a
         >
-        <nav aria-label="Main">
-          <a href="../../index.html#works">Work</a>
-          <a href="../../index.html#experience">Experience</a>
-          <a href="../../index.html#writing">Media</a>
-          <a href="../../index.html#awards">Awards</a>
-          <a href="../../cv/index.html">CV</a>
+        <nav aria-label="Main" class="header-nav">
+          <a href="../../#works">Work</a>
+          <a href="../../#experience">Experience</a>
+          <a href="../../#writing">Media</a>
+          <a href="../../#awards">Awards</a>
         </nav>
+        <details class="nav-menu">
+          <summary>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            Menu
+          </summary>
+          <nav aria-label="More pages" class="nav-popover">
+            <a class="nav-mobile" href="../../#works">Work</a>
+            <a class="nav-mobile" href="../../#experience">Experience</a>
+            <a class="nav-mobile" href="../../#writing">Media</a>
+            <a class="nav-mobile" href="../../#awards">Awards</a>
+            <a href="../../cv/index.html">CV</a>
+          </nav>
+        </details>
       </div>
+      <div class="reading-progress" aria-hidden="true"><span></span></div>
     </header>
     <main class="wrap" id="main">
       <article class="page">
@@ -74,19 +89,23 @@
           baselines. Prof. Kei Hang Katie Chan supervises this final year
           project in the Chan Molecular Epidemiology and Bioinformatics Group.
         </p>
-        <h2>Illustrated short</h2>
+        <h2>Benchmark pipeline and forecast results</h2>
         <video
-          aria-label="Eight-second AI-animated short inspired by long-horizon forecasting"
+          aria-label="Walkthrough of the benchmark pipeline and MIFlu forecast comparison"
           controls
-          height="720"
+          height="648"
           playsinline
-          poster="../../assets/forecasting-illustrated-poster.webp"
+          poster="../../assets/forecast-benchmark-cover.webp"
           preload="none"
-          width="1280"
+          width="1152"
         >
-          <source src="../../assets/forecasting-illustrated-short.mp4" type="video/mp4" />
+          <source src="../../assets/forecast-benchmark-walkthrough.mp4" type="video/mp4" />
         </video>
-        <p class="caption">A researcher works through a rainy night, aligning forecast traces before opening a window at dawn. AI animation made with Google Flow · 8 seconds, silent.</p>
+        <p class="caption">Steps in the benchmark, followed by MIFlu predictions and reported influenza-like illness (ILI) visits for the 24-week output window.</p>
+        <p class="caption">
+          <a href="../../assets/forecast-benchmark-pipeline.webp">Open the analytical pipeline</a>
+          · <a href="../../assets/forecast-miflu-observed-vs-predicted.webp">Open the MIFlu result figure</a>
+        </p>
         <h2>Evaluation</h2>
         <p>
           Each model received 104 weeks of history. I kept training, validation

@@ -65,24 +65,39 @@
         "alternateName": ["CHAN Sing Yeung", "Sing Yeung Chan"]
       }
     </script>
-    <link href="assets/solar.css?v=e7db2fb5751b" rel="stylesheet" />
+    <link href="assets/solar.css?v=7897e372c202" rel="stylesheet" />
     <link rel="stylesheet" href="assets/gallery.css?v=89ad90544a" />
+    <link rel="stylesheet" href="assets/navigation.css?v=d261e6b2e3" />
+    <script src="assets/navigation.js?v=606985f0c6" defer></script>
   </head>
   <body class="solar">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="top">
+    <header class="top site-header">
       <div class="wrap bar">
         <a class="brand" href="index.html"
           ><span aria-hidden="true" class="monogram">sc</span> Sunny Chan</a
         >
-        <nav aria-label="Main">
-          <a href="index.html#works">Work</a>
-          <a href="index.html#experience">Experience</a>
-          <a href="index.html#writing">Media</a>
-          <a href="index.html#awards">Awards</a>
-          <a href="cv/index.html">CV</a>
+        <nav aria-label="Main" class="header-nav">
+          <a href="#works">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#writing">Media</a>
+          <a href="#awards">Awards</a>
         </nav>
+        <details class="nav-menu">
+          <summary>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            Menu
+          </summary>
+          <nav aria-label="More pages" class="nav-popover">
+            <a class="nav-mobile" href="#works">Work</a>
+            <a class="nav-mobile" href="#experience">Experience</a>
+            <a class="nav-mobile" href="#writing">Media</a>
+            <a class="nav-mobile" href="#awards">Awards</a>
+            <a href="cv/index.html">CV</a>
+          </nav>
+        </details>
       </div>
+      <div class="reading-progress" aria-hidden="true"><span></span></div>
     </header>
     <main class="wrap layout" id="main">
       <div class="solar-art" aria-hidden="true"></div>
@@ -111,10 +126,23 @@
           <a href="mailto:minesunnya@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Email</a>
           <a href="https://github.com/CHANSingYeungSunny"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg>GitHub</a>
           <a href="https://www.linkedin.com/in/singyeungchansunny/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v6m0-9v.1m4 2.9v6m0-3a2.5 2.5 0 0 1 5 0v3"/></svg>LinkedIn</a>
-          <a href="cv/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg>Curriculum vitae</a>
         </nav>
       </aside>
       <div class="notebook">
+        <div class="biography">
+          <p>
+            I’m CHAN Sing Yeung (Sunny), a Computer and Data Engineering undergraduate at
+            <a href="https://www.cityu.edu.hk/">City University of Hong Kong</a
+            >. I led <a href="work/pokeplanet/">EchoQuest</a>, the
+            team that won the international track of the 2025 Tencent Cloud
+            EdgeOne Global Game Hackathon.
+          </p>
+          <p>
+            At DSAIL, I build molecular data tools with Dr. Gang Liu. For my
+            final year project with Prof. Kei Hang Katie Chan, I study how far
+            ahead we can forecast seasonal illness.
+          </p>
+        </div>
         <article class="spotlight">
           <div class="award-gallery">
             <div class="gallery-track" role="region" aria-label="PokePlanet award and press photos" tabindex="0">
@@ -163,20 +191,6 @@
             >
           </nav>
         </article>
-        <div class="biography">
-          <p>
-            I’m CHAN Sing Yeung (Sunny), a Computer and Data Engineering undergraduate at
-            <a href="https://www.cityu.edu.hk/">City University of Hong Kong</a
-            >. I led <a href="work/pokeplanet/">EchoQuest</a>, the
-            team that won the international track of the 2025 Tencent Cloud
-            EdgeOne Global Game Hackathon.
-          </p>
-          <p>
-            At DSAIL, I build molecular data tools with Dr. Gang Liu. For my
-            final year project with Prof. Kei Hang Katie Chan, I study how far
-            ahead we can forecast seasonal illness.
-          </p>
-        </div>
         <section class="journal" id="news">
           <h2>News</h2>
           <div class="updates">
@@ -255,7 +269,7 @@
                 <h3><a href="work/pokeplanet/">PokePlanet</a></h3>
                 <p>A 48-hour Unity game about endangered species, built with Zhai
                   Ting and Wang Lei.</p>
-                <p class="preview-caption">AI-animated short · 8 seconds. <a href="work/pokeplanet/#gameplay">See the gameplay</a>.</p>
+                <p class="preview-caption"><a href="work/pokeplanet/#gameplay">See the gameplay</a>.</p>
                 <ul class="work-links">
                   <li><a href="https://github.com/CHANSingYeungSunny/PokePlanet-EdgeOne">Game build</a></li>
                 </ul>
@@ -263,8 +277,8 @@
             </article>
             <article class="card" data-category="Research" data-selected="true">
               <div class="preview" data-title="Long-horizon illness forecasting">
-                <img src="assets/forecasting-illustrated-poster.webp" width="768" height="432" alt="An illustrated researcher opens a window over a harbor at sunrise" loading="lazy" />
-                <video hidden muted playsinline preload="none" data-src="assets/forecasting-illustrated-short.mp4" aria-label="Long-horizon illness forecasting illustrated short"></video>
+                <img src="assets/forecast-benchmark-cover.webp" width="1152" height="648" alt="Benchmark pipeline for the 28-model long-horizon influenza forecasting study" loading="lazy" />
+                <video hidden muted playsinline preload="none" data-src="assets/forecast-benchmark-walkthrough.mp4" aria-label="Forecast benchmark and MIFlu result preview"></video>
                 <button class="preview-toggle" type="button" aria-label="Play preview of Long-horizon illness forecasting" hidden>Play</button>
               </div>
               <div>
@@ -272,15 +286,16 @@
                 <h3><a href="work/forecasting/">Long-horizon illness forecasting</a></h3>
                 <p>I evaluated 28 models on 966 weeks of US surveillance data to
                   study how far ahead they could predict seasonal peaks.</p>
-                <p class="preview-caption">AI-animated short · 8 seconds.</p>
                 <ul class="work-links">
                   <li><a href="https://github.com/CHANSingYeungSunny/FLUTE-Flu">Benchmark code</a></li>
                 </ul>
               </div>
             </article>
             <article class="card" data-category="Research" data-selected="true">
-              <div class="preview">
-                <img src="assets/chembridge-scene.webp" width="640" height="360" alt="Illustration of a glowing molecular structure above a lab bench" loading="lazy" />
+              <div class="preview" data-title="ChemBridge">
+                <img src="assets/chembridge-showcase-poster.webp" width="768" height="432" alt="Example molecular structure exported by ChemBridge" loading="lazy" />
+                <video hidden muted playsinline preload="none" data-src="assets/chembridge-showcase.mp4" aria-label="ChemBridge illustrated preview"></video>
+                <button class="preview-toggle" type="button" aria-label="Play preview of ChemBridge" hidden>Play</button>
               </div>
               <div>
                 <small>DSAIL · Molecular informatics</small>
@@ -293,8 +308,10 @@
               </div>
             </article>
             <article class="card" data-category="Engineering" data-selected="true">
-              <div class="preview">
-                <img src="assets/health-monitor-scene.webp" width="640" height="360" alt="Illustration of signals from a multimodal health monitoring station" loading="lazy" />
+              <div class="preview" data-title="Multimodal health monitoring">
+                <img src="assets/health-monitor-showcase-poster.webp" width="768" height="432" alt="Three signal streams in the health-monitoring workflow" loading="lazy" />
+                <video hidden muted playsinline preload="none" data-src="assets/health-monitor-showcase.mp4" aria-label="Multimodal health monitoring illustrated preview"></video>
+                <button class="preview-toggle" type="button" aria-label="Play preview of Multimodal health monitoring" hidden>Play</button>
               </div>
               <div>
                 <small>Intel Cup · Honorable mention</small>
@@ -307,8 +324,10 @@
               </div>
             </article>
             <article class="card" data-category="Engineering" data-selected="false">
-              <div class="preview">
-                <img src="assets/uniselect-scene.webp" width="640" height="360" alt="Illustration of product recommendations above a Hong Kong market street" loading="lazy" />
+              <div class="preview" data-title="UniSelect shopping assistant">
+                <img src="assets/uniselect-showcase-poster.webp" width="768" height="432" alt="Three umbrella options compared against a shopper’s requirements" loading="lazy" />
+                <video hidden muted playsinline preload="none" data-src="assets/uniselect-showcase.mp4" aria-label="UniSelect shopping assistant illustrated preview"></video>
+                <button class="preview-toggle" type="button" aria-label="Play preview of UniSelect shopping assistant" hidden>Play</button>
               </div>
               <div>
                 <small>CityUHK · Backend lead</small>
@@ -321,8 +340,10 @@
               </div>
             </article>
             <article class="card" data-category="Research" data-selected="false">
-              <div class="preview">
-                <img src="assets/molecular-representations-scene.webp" width="640" height="360" alt="Illustration of one molecule represented as a 3D model and a line drawing" loading="lazy" />
+              <div class="preview" data-title="One molecule, eight representations">
+                <img src="assets/molecular-representations-showcase-poster.webp" width="768" height="432" alt="Example two-dimensional molecular representation from the project benchmark" loading="lazy" />
+                <video hidden muted playsinline preload="none" data-src="assets/molecular-representations-showcase.mp4" aria-label="One molecule, eight representations illustrated preview"></video>
+                <button class="preview-toggle" type="button" aria-label="Play preview of One molecule, eight representations" hidden>Play</button>
               </div>
               <div>
                 <small>Independent benchmark</small>
@@ -335,8 +356,10 @@
               </div>
             </article>
             <article class="card" data-category="Engineering" data-selected="false">
-              <div class="preview">
-                <img src="assets/backtesting-scene.webp" width="640" height="360" alt="Illustration of financial data crossing the Hong Kong skyline" loading="lazy" />
+              <div class="preview" data-title="Market data and backtesting">
+                <img src="assets/backtesting-showcase-poster.webp" width="768" height="432" alt="An animated price trace on a timeline with earlier and later periods" loading="lazy" />
+                <video hidden muted playsinline preload="none" data-src="assets/backtesting-showcase.mp4" aria-label="Market data and backtesting illustrated preview"></video>
+                <button class="preview-toggle" type="button" aria-label="Play preview of Market data and backtesting" hidden>Play</button>
               </div>
               <div>
                 <small>ChainSec · Financial data</small>
@@ -376,6 +399,7 @@
               CityUHK Department of Marketing. Led backend delivery for a
               multi-tenant assistant.
             </p>
+            <p class="reference-note"><strong>Supervisor reference.</strong> Prof. Zhilin Yang highlighted my contributions to e-commerce agents and research dashboards, and noted my dependability and ability to turn requirements into practical solutions.</p>
           </article>
           <article class="row">
             <span class="period"><time datetime="2025-06">Jun</time> – <time datetime="2025-08">Aug 2025</time></span>
@@ -392,6 +416,7 @@
               ChainSec Limited. Built financial data pipelines and portfolio
               backtests.
             </p>
+            <p class="reference-note"><strong>Supervisor reference.</strong> My ChainSec supervisor highlighted my work in development, testing and code review, and described me as detail-oriented and dependable under pressure.</p>
           </article>
         </section>
         <section class="journal" id="writing">

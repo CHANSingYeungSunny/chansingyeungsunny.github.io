@@ -1,8 +1,10 @@
 /* Homepage art and project previews. The project and award pages use site.css. */
 body.solar {
-  --ink: #292843;
-  --blue: #5b3f76;
-  --muted: #58536b;
+  --ink: #273044;
+  --blue: #8a493d;
+  --muted: #535b73;
+  --research: #355f70;
+  --engineering: #684581;
   --line: #ded8e6;
   --paper: #fffdfa;
 }
@@ -68,7 +70,7 @@ body.solar {
 }
 .solar .biography {
   max-width: 72ch;
-  padding: 3px 0 0;
+  margin-bottom: clamp(18px, 3.4vw, 32px);
 }
 .solar .spotlight {
   background: #fff9ec;
@@ -80,24 +82,45 @@ body.solar {
 }
 .solar .cards {
   display: grid;
-  gap: 13px;
+  gap: 17px;
   border: 0;
 }
 .solar .card {
   display: grid;
-  grid-template-columns: minmax(175px, 31%) minmax(0, 1fr);
+  grid-template-columns: minmax(175px, 35%) minmax(0, 1fr);
   gap: clamp(14px, 2.3vw, 28px);
-  border: 1px solid var(--line);
-  border-radius: 13px;
-  background: #fffdfbec;
-  padding: 14px;
+  border: 1px solid #e7dce2;
+  border-radius: 12px;
+  background: #fffdfbf2;
+  padding: clamp(14px, 2vw, 21px);
+  align-items: start;
 }
 .solar .card h3 {
   margin: 5px 0 7px;
   font-size: clamp(1.3rem, 2.1vw, 1.65rem);
 }
 .solar .card small {
-  color: #6b4b77;
+  color: var(--engineering);
+}
+.solar .card[data-category="Research"] small {
+  color: var(--research);
+}
+.solar .card h3 a {
+  color: var(--ink);
+  text-decoration-color: #bb8f80;
+}
+.solar .card h3 a:hover {
+  color: var(--blue);
+}
+.solar .reference-note {
+  margin-top: 8px;
+  padding-left: 11px;
+  border-left: 2px solid #b994ad;
+  font-size: .92rem;
+  color: var(--muted);
+}
+.reference-note strong {
+  color: var(--engineering);
 }
 .work-links {
   display: flex;
@@ -116,7 +139,8 @@ body.solar {
   aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: 8px;
-  background: #302d48;
+  background: #fff;
+  border: 1px solid #e8e0de;
 }
 .preview img,.preview video {
   display: block;
@@ -133,12 +157,12 @@ body.solar {
   z-index: 1;
   right: 8px;
   bottom: 8px;
-  min-height: 34px;
-  min-width: 36px;
+  min-height: 44px;
+  min-width: 44px;
   padding: 4px 11px;
   border: 1px solid #ffffff66;
   border-radius: 20px;
-  background: #242139f2;
+  background: #42354ce8;
   color: white;
   font: 600 .8rem/1.4 system-ui, sans-serif;
   cursor: pointer;
@@ -167,10 +191,14 @@ body.solar {
   .identity {
     padding: 0;
     margin: 0;
+    align-items: start;
   }
   .name-note {
     grid-column: 1 / -1;
     margin: 3px 0 1px;
+  }
+  .solar .profiles {
+    gap: 4px 16px;
   }
 }
 @media (max-width: 540px) {

@@ -1,0 +1,108 @@
+html {
+  scroll-padding-top: calc(var(--header-height, 75px) + 18px);
+}
+.top.site-header {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  border-top-color: #9f785a;
+  background: #fffdf9;
+  box-shadow: 0 4px 24px #45342d0d;
+}
+.site-header .bar {
+  min-height: 65px;
+  flex-wrap: nowrap;
+  gap: clamp(8px, 3vw, 32px);
+  padding-block: 8px;
+}
+.site-header .header-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(13px, 2.4vw, 28px);
+}
+.nav-menu {
+  position: relative;
+}
+.nav-menu summary {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 10px;
+  border: 1px solid #e3d9dd;
+  border-radius: 8px;
+  background: white;
+  font-size: .9rem;
+  cursor: pointer;
+  list-style: none;
+}
+.nav-menu summary::-webkit-details-marker {
+  display: none;
+}
+.nav-menu summary svg {
+  width: 18px;
+  height: 18px;
+}
+.nav-popover {
+  position: absolute;
+  top: calc(100% + 7px);
+  right: 0;
+  width: min(245px, 82vw);
+  display: grid;
+  gap: 4px;
+  padding: 8px;
+  background: #fffdfb;
+  border: 1px solid #e0d6db;
+  border-radius: 10px;
+  box-shadow: 0 12px 36px #38274726;
+}
+.nav-popover a {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  padding-inline: 12px;
+  border-radius: 5px;
+}
+.nav-popover a:hover,
+.nav-popover a:focus-visible {
+  background: #f3e9f3;
+}
+.nav-mobile {
+  display: none !important;
+}
+.reading-progress {
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 3px;
+  pointer-events: none;
+  background: #e9e0e4;
+}
+.reading-progress span {
+  display: block;
+  height: 100%;
+  width: var(--page-progress, 0%);
+  background: linear-gradient(90deg, #b56865, #ce9665 24%, #b19f70 43%, #789b97 65%, #797bae 83%, #9b6c90);
+}
+@media (min-width: 731px) {
+  .solar .identity {
+    top: calc(var(--header-height, 75px) + 18px);
+  }
+}
+@media (max-width: 730px) {
+  .site-header .header-nav {
+    display: none;
+  }
+  .site-header .brand {
+    min-width: 0;
+    gap: 9px;
+  }
+  .nav-popover .nav-mobile {
+    display: flex !important;
+  }
+}
+@media print {
+  .site-header {
+    display: none;
+  }
+}
