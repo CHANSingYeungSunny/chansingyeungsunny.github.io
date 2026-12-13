@@ -24,6 +24,9 @@ html {
 }
 .site-header .bar .nav-popover {
   width: min(245px, 82vw);
+  max-height: calc(100vh - var(--header-height, 65px) - 16px);
+  max-height: calc(100dvh - var(--header-height, 65px) - 16px);
+  overflow-y: auto;
   display: grid;
   gap: 2px;
 }
@@ -38,6 +41,7 @@ html {
   gap: clamp(13px, 2.4vw, 28px);
 }
 .nav-menu {
+  display: none;
   position: relative;
 }
 .nav-menu summary {
@@ -67,9 +71,6 @@ html {
   position: absolute;
   top: calc(100% + 7px);
   right: 0;
-  width: min(245px, 82vw);
-  display: grid;
-  gap: 4px;
   padding: 8px;
   background: #fff;
   border: 1px solid #dce2ee;
@@ -87,9 +88,6 @@ html {
 .nav-popover a:focus-visible {
   background: #eff3fc;
 }
-.nav-mobile {
-  display: none !important;
-}
 .reading-progress {
   position: absolute;
   inset: auto 0 -1px;
@@ -104,6 +102,11 @@ html {
   background: linear-gradient(90deg, #db79ac, #ae86df 28%, #748be4 53%, #499fd0 76%, #42b5ab);
 }
 @media (min-width: 731px) {
+  .site-header .header-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
   .solar .identity {
     top: calc(var(--header-height, 75px) + 18px);
   }
@@ -111,6 +114,9 @@ html {
 @media (max-width: 730px) {
   .site-header .header-nav {
     display: none;
+  }
+  .site-header .nav-menu {
+    display: block;
   }
   .site-header .bar {
     min-height: 58px;
@@ -138,9 +144,6 @@ html {
     min-width: 0;
     font-size: 1.25rem;
     gap: 9px;
-  }
-  .nav-popover .nav-mobile {
-    display: flex !important;
   }
 }
 @media print {

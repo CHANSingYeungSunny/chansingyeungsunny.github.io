@@ -10,6 +10,7 @@ function updateProgress() {
 }
 
 function updateLayout() {
+  if (menu.open && !menu.getClientRects().length) menu.open = false;
   document.documentElement.style.setProperty("--header-height", header.offsetHeight + "px");
   updateProgress();
 }
