@@ -88,31 +88,30 @@
           agent layer. Prof. Chak Chung Ray Cheung supervised the team. The
           project received an Honorable Mention in July 2026.
         </p>
-        <h2>Illustrated preview</h2>
+        <h2>Project film</h2>
         <video
-          aria-label="Multimodal health monitoring illustrated preview"
+          aria-label="Multimodal health monitoring project film"
           controls
-          height="432"
+          height="720"
           playsinline
-          poster="../../assets/health-monitor-showcase-poster.webp"
+          poster="../../assets/health-monitor-film-poster.webp"
           preload="none"
-          width="768"
+          width="1280"
         >
-          <source src="../../assets/health-monitor-showcase.mp4" type="video/mp4" />
+          <source src="../../assets/health-monitor-film.mp4" type="video/mp4" />
         </video>
-        <p class="caption">Different measurements come into view as separate signals and are brought together on one dashboard.</p>
         <h2>From signals to a dashboard</h2>
         <p>
-          Separate encoders process the inputs before a Transformer combines
-          their features. The agent layer runs tools in parallel and passes the
-          results to the dashboard. The public modules make it possible to
-          inspect one stage at a time.
+          Swin-Tiny, an Audio Spectrogram Transformer, and iTransformer encode facial
+          video, cough audio, and physiological signals, respectively. A four-layer
+          Transformer fuses those features for a three-class prediction. The dashboard
+          simulator replays predictions into the FastAPI agent service.
         </p>
-        <h2>How to explore the project</h2>
+        <h2>What the agent layer does</h2>
         <p>
-          Start with the fusion repository for the model architecture, then
-          follow the agent service and dashboard repositories to see how the
-          prototype presents its outputs.
+          The coordinator wraps the single-agent baseline, runs anomaly and trend
+          analysis, and can enrich the baseline with an LLM. Its context router calls
+          registered HTTP tools in parallel and aggregates their responses for the dashboard.
         </p>
         <h2>Project links</h2>
         <ul class="source">

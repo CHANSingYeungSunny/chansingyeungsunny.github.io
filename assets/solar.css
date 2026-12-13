@@ -119,9 +119,6 @@ body.solar {
   font-size: .92rem;
   color: var(--muted);
 }
-.reference-note strong {
-  color: var(--engineering);
-}
 .work-links {
   display: flex;
   flex-wrap: wrap;
@@ -166,6 +163,10 @@ body.solar {
   color: white;
   font: 600 .8rem/1.4 system-ui, sans-serif;
   cursor: pointer;
+}
+.preview--figure .preview-toggle {
+  top: 8px;
+  bottom: auto;
 }
 .preview-toggle:hover {
   background: #4e3e69;
