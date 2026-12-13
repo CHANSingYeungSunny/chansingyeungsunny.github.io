@@ -71,23 +71,8 @@
   align-items: start;
 }
 @media (max-width: 730px) {
-  .solar .bar {
-    gap: 4px;
-    padding-block: 9px;
-  }
-  .solar .bar nav {
-    width: 100%;
-    justify-content: space-between;
-    gap: 4px;
-  }
-  .solar .bar nav a {
-    display: grid;
-    min-height: 44px;
-    place-items: center;
-    padding-inline: .22rem;
-  }
   .solar .identity h1 {
-    font-size: clamp(1.48rem, 6vw, 2.05rem);
+    font-size: clamp(1.25rem, 5.9vw, 1.8rem);
     line-height: 1.06;
   }
   .solar .layout {
@@ -110,9 +95,5 @@
     min-height: 44px;
     align-items: center;
     display: inline-flex;
-  }
-  .solar .preview-toggle {
-    min-height: 44px;
-    min-width: 48px;
   }
 }

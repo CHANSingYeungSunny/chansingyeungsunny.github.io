@@ -28,7 +28,9 @@ for (const preview of previews) {
     button.disabled = true;
   });
 
-  button.addEventListener("click", async () => {
+  // The entire cover is a touch target. The native button handles the keyboard.
+  preview.addEventListener("click", async () => {
+    if (button.disabled) return;
     if (active === preview && !video.paused) {
       video.pause();
       return;

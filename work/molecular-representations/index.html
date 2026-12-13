@@ -43,7 +43,7 @@
         "about": { "@id": "https://chansingyeungsunny.github.io/#sunny" }
       }
     </script>
-    <link rel="stylesheet" href="../../assets/navigation.css?v=d261e6b2e3" />
+    <link rel="stylesheet" href="../../assets/navigation.css?v=20261213evening" />
     <script src="../../assets/navigation.js?v=606985f0c6" defer></script>
   </head>
   <body>
@@ -62,7 +62,7 @@
         <details class="nav-menu">
           <summary>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-            Menu
+            <span>Menu</span>
           </summary>
           <nav aria-label="More pages" class="nav-popover">
             <a class="nav-mobile" href="../../#works">Work</a>
@@ -88,19 +88,19 @@
           model and molecules fixed and varied the representation, including
           line notations, structure-file text and images.
         </p>
-        <h2>Illustrated preview</h2>
+        <h2>Does the input format change the answer?</h2>
         <video
-          aria-label="One molecule, eight representations illustrated preview"
+          aria-label="Molecular representations and hydrogen-bond donor benchmark"
           controls
-          height="432"
+          height="720"
           playsinline
-          poster="../../assets/molecular-representations-showcase-poster.webp"
+          poster="../../assets/molecular-representations-film-poster.webp"
           preload="none"
-          width="768"
+          width="1280"
         >
-          <source src="../../assets/molecular-representations-showcase.mp4" type="video/mp4" />
+          <source src="../../assets/molecular-representations-film.mp4" type="video/mp4" />
         </video>
-        <p class="caption">A chemical graph is compared with a 3D conformer and a molecular fingerprint, three views from the project.</p>
+        <p class="caption">For test case 100067, the RDKit reference is two hydrogen-bond donors. Across 199 molecules, the model answered correctly for 97.5% of images and 81.4% of SMILES strings. <a href="../../assets/molecular-donor-accuracy.png">Open the eight-format comparison</a>.</p>
         <h2>Scoring the responses</h2>
         <p>
           I compared model answers against independently computed RDKit

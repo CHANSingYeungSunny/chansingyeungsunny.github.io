@@ -1,21 +1,12 @@
 /* Homepage art and project previews. The project and award pages use site.css. */
 body.solar {
   --ink: #273044;
-  --blue: #8a493d;
+  --blue: #57508b;
   --muted: #535b73;
   --research: #355f70;
   --engineering: #684581;
   --line: #ded8e6;
-  --paper: #fffdfa;
-}
-.solar .top {
-  border-top-color: #9b6c59;
-  position: relative;
-  z-index: 1;
-  background: linear-gradient(90deg, #fffdf8, #f8f3ff 68%, #fff8ea);
-}
-.solar .bar {
-  min-height: 69px;
+  --paper: #fff;
 }
 .solar .monogram {
   border-radius: 50%;
@@ -42,7 +33,7 @@ body.solar {
   background: linear-gradient(140deg, #fffdfaeb, #fffdfa66);
 }
 .solar .portrait-box {
-  background: linear-gradient(135deg, #f4c785, #f8f1e9 45%, #c0b0dd);
+  background: linear-gradient(135deg, #b5c6e7, #f2f4ff 45%, #c7bde0);
 }
 .solar .identity h1 {
   font-size: 2.3rem;
@@ -50,8 +41,8 @@ body.solar {
 .name-note {
   margin: 0 0 15px;
   padding-left: 10px;
-  border-left: 2px solid #b98a57;
-  color: #664858;
+  border-left: 2px solid #b1a7d8;
+  color: #53496c;
   font: 1rem/1.45 Georgia, serif;
 }
 .name-note span {
@@ -73,7 +64,7 @@ body.solar {
   margin-bottom: clamp(18px, 3.4vw, 32px);
 }
 .solar .spotlight {
-  background: #fff9ec;
+  background: #fbfbff;
   box-shadow: 0 12px 42px #6a4d6020;
 }
 .solar .filters button[aria-pressed="true"] {
@@ -89,9 +80,9 @@ body.solar {
   display: grid;
   grid-template-columns: minmax(175px, 35%) minmax(0, 1fr);
   gap: clamp(14px, 2.3vw, 28px);
-  border: 1px solid #e7dce2;
+  border: 1px solid #e0e5ef;
   border-radius: 12px;
-  background: #fffdfbf2;
+  background: #ffffffed;
   padding: clamp(14px, 2vw, 21px);
   align-items: start;
 }
@@ -137,7 +128,8 @@ body.solar {
   overflow: hidden;
   border-radius: 8px;
   background: #fff;
-  border: 1px solid #e8e0de;
+  border: 1px solid #e0e5ef;
+  cursor: pointer;
 }
 .preview img,.preview video {
   display: block;
@@ -152,35 +144,69 @@ body.solar {
 .preview-toggle {
   position: absolute;
   z-index: 1;
-  right: 8px;
-  bottom: 8px;
+  right: 1px;
+  bottom: 1px;
   min-height: 44px;
   min-width: 44px;
   padding: 4px 11px;
   border: 1px solid #ffffff66;
-  border-radius: 20px;
-  background: #42354ce8;
+  border-radius: 24px;
+  background: #1c263dbf;
   color: white;
   font: 600 .8rem/1.4 system-ui, sans-serif;
   cursor: pointer;
 }
+.preview-toggle:is([aria-label^="Play"], [aria-label^="Pause"]) {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  font-size: 0;
+  min-width: 44px;
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: transparent;
+}
+.preview-toggle:is([aria-label^="Play"], [aria-label^="Pause"])::before {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  background: #172541bd;
+  box-shadow: 0 1px 5px #24324d26;
+}
+.preview-toggle[aria-label^="Play"]::after {
+  content: "";
+  position: relative;
+  left: 1px;
+  border: solid transparent;
+  border-width: 7px 0 7px 11px;
+  border-left-color: #fff;
+}
+.preview-toggle[aria-label^="Pause"]::after {
+  content: "";
+  position: relative;
+  width: 4px;
+  height: 12px;
+  border-inline: 4px solid white;
+}
+.preview:hover .preview-toggle::before,
+.preview-toggle[aria-label^="Pause"]::before {
+  background: #655593df;
+}
 .preview--figure .preview-toggle {
-  top: 8px;
+  top: 1px;
   bottom: auto;
 }
 .preview-toggle:hover {
   background: #4e3e69;
-}
-.preview-caption {
-  margin: 10px 0 0;
-  font-size: .85rem;
-  color: var(--muted);
 }
 @media (max-width: 730px) {
   .solar .layout {
     position: relative;
   }
   .solar-art {
+    opacity: .24;
     position: absolute;
     inset: 0 calc((100% - 100vw) / 2) auto;
     height: 600px;
@@ -192,19 +218,69 @@ body.solar {
   .identity {
     padding: 0;
     margin: 0;
-    align-items: start;
+    align-items: center;
+    background: none;
+    grid-template-columns: clamp(74px, 22vw, 98px) minmax(0, 1fr);
+    gap: 12px 14px;
+  }
+  .identity .portrait-box {
+    width: 100%;
+    padding: 3px;
+  }
+  .identity .degree {
+    font-size: .84rem;
+    line-height: 1.42;
+  }
+  .solar .name-note {
+    padding-left: 12px;
+    margin: 4px 0 0;
+    line-height: 1.55;
+  }
+  .solar .name-note span {
+    font-size: .84rem;
+  }
+  .solar .biography p:first-child {
+    font-size: 1.035rem;
+  }
+  .solar .biography p {
+    text-wrap: pretty;
+    line-height: 1.55;
+  }
+  .solar .row .source {
+    gap: 5px 16px;
+    margin-top: 8px;
+  }
+  .solar .row .source a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: .92rem;
+  }
+  .solar .foot {
+    padding: 18px 0 26px;
+    gap: 8px 14px;
+    font-size: .8rem;
+  }
+  .solar .foot nav {
+    gap: 15px;
+  }
+  .solar .foot a {
+    font-size: .84rem;
   }
   .name-note {
     grid-column: 1 / -1;
     margin: 3px 0 1px;
   }
   .solar .profiles {
-    gap: 4px 16px;
+    gap: 4px 14px;
+    padding: 0 0 5px;
   }
 }
 @media (max-width: 540px) {
   .solar .card {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 10px 10px 15px;
+    gap: 12px;
   }
   .preview img,.preview video {
     height: 100%;
