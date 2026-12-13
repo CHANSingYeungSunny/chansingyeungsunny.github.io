@@ -198,17 +198,20 @@ body.solar {
   top: 1px;
   bottom: auto;
 }
-.preview-toggle:hover {
-  background: #4e3e69;
+#awards .row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
 }
 @media (max-width: 730px) {
   .solar .layout {
     position: relative;
+    width: 100%;
+    padding-inline: 4.5%;
   }
   .solar-art {
     opacity: .24;
     position: absolute;
-    inset: 0 calc((100% - 100vw) / 2) auto;
+    inset: 0 0 auto;
     height: 600px;
     background:
       linear-gradient(0deg, #fffdfa 6%, transparent 67%),
@@ -255,6 +258,9 @@ body.solar {
     align-items: center;
     min-height: 44px;
     font-size: .92rem;
+  }
+  .filters button {
+    min-height: 44px;
   }
   .solar .foot {
     padding: 18px 0 26px;
