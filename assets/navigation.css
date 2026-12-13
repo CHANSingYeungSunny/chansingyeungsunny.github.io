@@ -40,6 +40,24 @@ html {
   align-items: center;
   gap: clamp(13px, 2.4vw, 28px);
 }
+.site-header nav a[aria-current] {
+  position: relative;
+  color: #694b91;
+}
+.site-header .header-nav a[aria-current] { text-decoration: none; }
+.site-header .header-nav a[aria-current]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 1px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #ad66a1, #707bc8);
+}
+.site-header .nav-popover a[aria-current] {
+  background: #f2effb;
+  text-decoration: underline;
+  text-underline-offset: .28em;
+}
 .nav-menu {
   display: none;
   position: relative;
@@ -106,9 +124,6 @@ html {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
-  }
-  .solar .identity {
-    top: calc(var(--header-height, 75px) + 18px);
   }
 }
 @media (max-width: 730px) {

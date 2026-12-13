@@ -28,3 +28,19 @@ buttons.forEach((button) =>
 );
 showProjects("Selected");
 filters.hidden = false;
+
+const awards = document.querySelector(".honours");
+const awardButton = document.querySelector(".award-toggle");
+function showAwardDetails(expanded) {
+  awards.classList.toggle("compact", !expanded);
+  awardButton.textContent = expanded ? "Hide award details" : "Show award details";
+  awardButton.setAttribute("aria-expanded", String(expanded));
+}
+awardButton.addEventListener("click", () => {
+  showAwardDetails(awards.classList.contains("compact"));
+  if (awardButton.getBoundingClientRect().bottom > innerHeight) {
+    awardButton.scrollIntoView({ block: "nearest" });
+  }
+});
+showAwardDetails(false);
+awardButton.hidden = false;

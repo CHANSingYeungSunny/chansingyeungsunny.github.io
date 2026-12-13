@@ -43,8 +43,8 @@
         "about": { "@id": "https://chansingyeungsunny.github.io/#sunny" }
       }
     </script>
-    <link rel="stylesheet" href="../../assets/navigation.css?v=20261213adaptive" />
-    <script src="../../assets/navigation.js?v=20261213adaptive" defer></script>
+    <link rel="stylesheet" href="../../assets/navigation.css?v=20261213sections" />
+    <script src="../../assets/navigation.js?v=20261213sections" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -54,9 +54,9 @@
           ><span aria-hidden="true" class="monogram">sc</span> Sunny Chan</a
         >
         <nav aria-label="Main" class="header-nav">
-          <a href="../../#works">Work</a>
+          <a href="../../#works" aria-current="location">Work</a>
           <a href="../../#experience">Experience</a>
-          <a href="../../#writing">Media</a>
+          <a href="../../#writing">Writing</a>
           <a href="../../#awards">Awards</a>
           <a href="../../cv/index.html">CV</a>
         </nav>
@@ -66,9 +66,9 @@
             <span>Menu</span>
           </summary>
           <nav aria-label="Main" class="nav-popover">
-            <a href="../../#works">Work</a>
+            <a href="../../#works" aria-current="location">Work</a>
             <a href="../../#experience">Experience</a>
-            <a href="../../#writing">Media</a>
+            <a href="../../#writing">Writing</a>
             <a href="../../#awards">Awards</a>
             <a href="../../cv/index.html">CV</a>
           </nav>
@@ -114,7 +114,7 @@
           training period and used validation data to select checkpoints. Four
           forecast horizons and ten seeds per model yielded 1,120 runs.
         </p>
-        <h2>What I found</h2>
+        <h2 id="results">What I found</h2>
         <p>
           Across all valid test windows, MIFlu had the lowest mean squared error
           among the 28 models. I also examined peak timing and height because a

@@ -70,10 +70,10 @@
         "alternateName": ["CHAN Sing Yeung", "Sing Yeung Chan"]
       }
     </script>
-    <link href="assets/solar.css?v=20261213chant" rel="stylesheet" />
+    <link href="assets/solar.css?v=20261213sections" rel="stylesheet" />
     <link rel="stylesheet" href="assets/gallery.css?v=20261213evening" />
-    <link rel="stylesheet" href="assets/navigation.css?v=20261213adaptive" />
-    <script src="assets/navigation.js?v=20261213adaptive" defer></script>
+    <link rel="stylesheet" href="assets/navigation.css?v=20261213sections" />
+    <script src="assets/navigation.js?v=20261213sections" defer></script>
   </head>
   <body class="solar">
     <a class="skip" href="#main">Skip to content</a>
@@ -85,7 +85,7 @@
         <nav aria-label="Main" class="header-nav">
           <a href="#works">Work</a>
           <a href="#experience">Experience</a>
-          <a href="#writing">Media</a>
+          <a href="#writing">Writing</a>
           <a href="#awards">Awards</a>
           <a href="cv/index.html">CV</a>
         </nav>
@@ -97,7 +97,7 @@
           <nav aria-label="Main" class="nav-popover">
             <a href="#works">Work</a>
             <a href="#experience">Experience</a>
-            <a href="#writing">Media</a>
+            <a href="#writing">Writing</a>
             <a href="#awards">Awards</a>
             <a href="cv/index.html">CV</a>
           </nav>
@@ -142,8 +142,10 @@
             international track of the 2025 Tencent Cloud EdgeOne Global Game Hackathon.
           </p>
           <p>
-            At <a href="https://www.cityu.edu.hk/">CityUHK</a>, I build molecular data tools
-            with Dr. Gang Liu at DSAIL and study seasonal illness forecasting
+            At <a class="institution cityu" href="https://www.cityu.edu.hk/">CityUHK</a>,
+            I build molecular data tools with Dr. Gang Liu at
+            <a class="institution dsail" href="https://liugangcode.github.io/dsail.html">DSAIL</a>
+            and study seasonal illness forecasting
             with Prof. Kei Hang Katie Chan.
           </p>
         </div>
@@ -198,38 +200,13 @@
         <section class="journal" id="news">
           <h2>News</h2>
           <div class="updates">
-            <p>
-              <time datetime="2026-11">Nov 2026</time>
-          <span
-                >Completed the
-                <a href="work/forecasting/index.html"
-                  >28-model forecasting benchmark</a
-                >
-                across four horizons and ten seeds.</span
-              >
-            </p>
-            <p>
-              <time datetime="2026-09">Sep 2026</time>
-          <span
-                >Joined DSAIL as a research assistant in AI for science.</span
-              >
-            </p>
+            <p><time datetime="2026-11">Nov 2026</time><a href="work/forecasting/#results">Completed the 28-model forecasting benchmark across four horizons and ten seeds.</a></p>
+            <p><time datetime="2026-09">Sep 2026</time><a href="work/chembridge/">Joined DSAIL to build molecular data tools with Dr. Gang Liu.</a></p>
             <details>
               <summary>Earlier updates</summary>
-              <p>
-                <time datetime="2026-07">Jul 2026</time>
-          <span
-                  >Our multimodal health monitoring team received an Intel Cup
-                  Honorable Mention.</span
-                >
-              </p>
-              <p>
-                <time datetime="2025-09">Sep 2025</time>
-          <span
-                  >EchoQuest won first prize in the Tencent hackathon’s
-                  international track.</span
-                >
-              </p>
+              <p><time datetime="2026-07">Jul 2026</time><a href="work/health-monitor/">Our multimodal health monitoring team earned an Intel Cup Honorable Mention.</a></p>
+              <p><time datetime="2025-09">Sep 2025</time><a href="work/pokeplanet/">EchoQuest won first prize in the international track with PokePlanet.</a></p>
+              <p><time datetime="2025-08">Aug 2025</time><a href="work/chant/">Chant made the global top 10 and won Best EdgeOne Implementation.</a></p>
             </details>
           </div>
         </section>
@@ -265,242 +242,299 @@
             <article class="card" data-category="Engineering" data-selected="true">
               <div class="preview" data-title="PokePlanet">
                 <img src="assets/pokeplanet-crane-poster.webp" width="768" height="432" alt="A red-crowned crane spreads its wings above a restored wetland at dawn" loading="lazy" />
-                <video hidden muted playsinline preload="none" data-src="assets/pokeplanet-film.mp4" aria-label="PokePlanet wetland story and competition gameplay"></video>
+                <video hidden muted loop playsinline preload="none" data-src="assets/pokeplanet-film.mp4" aria-label="PokePlanet wetland story and competition gameplay"></video>
                 <button class="preview-toggle" type="button" aria-label="Play preview of PokePlanet" hidden>Play</button>
               </div>
               <div>
-                <small>International first prize · Team lead</small>
+                <small>International first prize · Tencent final</small>
                 <h3><a href="work/pokeplanet/">PokePlanet</a></h3>
-                <p>I built this Unity game about endangered species with Zhai Ting
-                  and Wang Lei in 48 hours at the Tencent hackathon final.</p>
-                <ul class="work-links">
-                  <li><a href="assets/pokeplanet-gameplay.mp4">Gameplay</a></li>
-                  <li><a href="https://github.com/CHANSingYeungSunny/PokePlanet-EdgeOne">Game build</a></li>
-                </ul>
+                <p class="credit"><span>EchoQuest · With Zhai Ting and Wang Lei</span><span class="role">Team lead</span></p>
+                <p>We built a wildlife matching game in 48 hours. Each pair helps an endangered animal grow from egg to adult.</p>
+                <div class="resources">
+                  <ul class="work-links">
+                    <li><a href="assets/pokeplanet-gameplay.mp4">Gameplay</a></li>
+                    <li><a href="https://github.com/CHANSingYeungSunny/PokePlanet-EdgeOne">Game build</a></li>
+                  </ul>
+                  <div class="stack"><span>Unity</span><span>WebGL</span></div>
+                </div>
               </div>
             </article>
             <article class="card" data-category="Engineering" data-selected="true">
               <div class="preview" data-title="Chant">
                 <img src="assets/chant-film-poster.webp" width="1280" height="720" alt="A player wearing headphones leans towards a microphone overlooking Victoria Harbour" loading="lazy" />
-                <video hidden muted playsinline preload="none" data-src="assets/chant-film.mp4" aria-label="How a spoken command triggers an action in Chant"></video>
+                <video hidden muted loop playsinline preload="none" data-src="assets/chant-film.mp4" aria-label="How a spoken command triggers an action in Chant"></video>
                 <button class="preview-toggle" type="button" aria-label="Play preview of Chant" hidden>Play</button>
               </div>
               <div>
                 <small>Global Top 10 · Best EdgeOne Implementation Award</small>
                 <h3><a href="work/chant/">Chant</a></h3>
-                <p>For Tencent’s preliminary round, I led development of a Unity WebGL
-                  game where players race the clock by speaking commands. We deployed it
-                  worldwide on Tencent Cloud EdgeOne.</p>
-                <ul class="work-links">
-                  <li><a href="https://www.youtube.com/watch?v=cCVEwLx5mmk">Submission video</a></li>
-                  <li><a href="https://edgeone.ai/showcase/hackathon">Tencent showcase</a></li>
-                </ul>
+                <p class="credit"><span>EchoQuest · Tencent preliminary round</span><span class="role">Team lead</span></p>
+                <p>Players race the clock by speaking commands. We connected real-time speech recognition to a browser game and deployed it worldwide.</p>
+                <div class="resources">
+                  <ul class="work-links">
+                    <li><a href="https://www.youtube.com/watch?v=cCVEwLx5mmk">Submission video</a></li>
+                    <li><a href="https://edgeone.ai/showcase/hackathon">Tencent showcase</a></li>
+                  </ul>
+                  <div class="stack"><span>Unity WebGL</span><span>EdgeOne</span></div>
+                </div>
               </div>
             </article>
             <article class="card" data-category="Research" data-selected="true">
               <div class="preview" data-title="Long-horizon illness forecasting">
                 <img src="assets/forecast-benchmark-cover.webp" width="1152" height="648" alt="Benchmark pipeline for the 28-model long-horizon influenza forecasting study" loading="lazy" />
-                <video hidden muted playsinline preload="none" data-src="assets/forecasting-film.mp4" aria-label="Forecast benchmark and MIFlu result preview"></video>
+                <video hidden muted loop playsinline preload="none" data-src="assets/forecasting-film.mp4" aria-label="Forecast benchmark and MIFlu result preview"></video>
                 <button class="preview-toggle" type="button" aria-label="Play preview of Long-horizon illness forecasting" hidden>Play</button>
               </div>
               <div>
                 <small>Final year project · Forecasting</small>
                 <h3><a href="work/forecasting/">Long-horizon illness forecasting</a></h3>
-                <p>I evaluated 28 models on 966 weeks of US surveillance data to
-                  study how far ahead they could predict seasonal peaks.</p>
-                <ul class="work-links">
-                  <li><a href="https://github.com/CHANSingYeungSunny/FLUTE-Flu">Benchmark code</a></li>
-                </ul>
+                <p class="credit"><span>Supervised by Prof. Kei Hang Katie Chan</span><span class="role">Student researcher</span></p>
+                <p>I compared 28 models over 966 weeks of US data. MIFlu had the lowest mean squared error across the four forecast horizons.</p>
+                <div class="resources">
+                  <ul class="work-links">
+                    <li><a href="https://github.com/CHANSingYeungSunny/FLUTE-Flu">Benchmark code</a></li>
+                  </ul>
+                  <div class="stack"><span>Python</span><span>Time series</span></div>
+                </div>
               </div>
             </article>
             <article class="card" data-category="Research" data-selected="true">
               <div class="preview" data-title="ChemBridge">
                 <img src="assets/chembridge-film-poster.webp" width="1280" height="720" alt="A researcher checks molecular diagrams at a pair of monitors" loading="lazy" />
-                <video hidden muted playsinline preload="none" data-src="assets/chembridge-film.mp4" aria-label="ChemBridge demo with ESOL and BBBP conversion results"></video>
+                <video hidden muted loop playsinline preload="none" data-src="assets/chembridge-film.mp4" aria-label="ChemBridge demo with ESOL and BBBP conversion results"></video>
                 <button class="preview-toggle" type="button" aria-label="Play preview of ChemBridge" hidden>Play</button>
               </div>
               <div>
-                <small>DSAIL · Molecular informatics</small>
+                <small>Molecular informatics</small>
                 <h3><a href="work/chembridge/">ChemBridge</a></h3>
-                <p>A molecular file converter that keeps a record of every
-                  structure it validates, renders or fails to parse.</p>
-                <ul class="work-links">
-                  <li><a href="work/chembridge/#demo">Demo</a></li>
-                  <li><a href="https://github.com/CHANSingYeungSunny/chem-structure-converter">Source code</a></li>
-                </ul>
+                <p class="credit"><span>With Dr. Gang Liu · DSAIL</span><span class="role">Research assistant</span></p>
+                <p>My converter processed all 1,128 ESOL records and 2,039 of 2,050 BBBP records. It logged the 11 failures for review.</p>
+                <div class="resources">
+                  <ul class="work-links">
+                    <li><a href="work/chembridge/#demo">Demo</a></li>
+                    <li><a href="https://github.com/CHANSingYeungSunny/chem-structure-converter">Source code</a></li>
+                  </ul>
+                  <div class="stack"><span>Python</span><span>RDKit</span><span>Streamlit</span></div>
+                </div>
               </div>
             </article>
             <article class="card" data-category="Engineering" data-selected="true">
               <div class="preview" data-title="Multimodal health monitoring">
                 <img src="assets/health-monitor-film-poster.webp" width="1280" height="720" alt="Two student engineers test the monitoring prototype in a lab overlooking Hong Kong" loading="lazy" />
-                <video hidden muted playsinline preload="none" data-src="assets/health-monitor-film.mp4" aria-label="Multimodal health monitoring project film"></video>
+                <video hidden muted loop playsinline preload="none" data-src="assets/health-monitor-film.mp4" aria-label="Multimodal health monitoring project film"></video>
                 <button class="preview-toggle" type="button" aria-label="Play preview of Multimodal health monitoring" hidden>Play</button>
               </div>
               <div>
-                <small>Intel Cup · Honorable mention</small>
+                <small>Honorable Mention · Intel Cup</small>
                 <h3><a href="work/health-monitor/">Multimodal health monitoring</a></h3>
-                <p>I worked on Transformer fusion and the FastAPI agent layer for our Intel Cup prototype, which combines facial video, cough audio and physiological signals.</p>
-                <ul class="work-links">
-                  <li><a href="https://github.com/CHANSingYeungSunny/Intel-Cup-Multimodal-Fusion-Layer">Fusion code</a></li>
-                  <li><a href="https://github.com/CHANSingYeungSunny/Intel-Cup-Multimodal-Multi-AI-Agent-Layer">Agent code</a></li>
-                </ul>
+                <p class="credit"><span>Supervised by Prof. Chak Chung Ray Cheung</span><span class="role">Core developer</span></p>
+                <p>I worked on the fusion model and agent layer that bring facial video, cough audio and physiological signals into one dashboard.</p>
+                <div class="resources">
+                  <ul class="work-links">
+                    <li><a href="https://github.com/CHANSingYeungSunny/Intel-Cup-Multimodal-Fusion-Layer">Fusion code</a></li>
+                    <li><a href="https://github.com/CHANSingYeungSunny/Intel-Cup-Multimodal-Multi-AI-Agent-Layer">Agent code</a></li>
+                  </ul>
+                  <div class="stack"><span>Transformer</span><span>FastAPI</span></div>
+                </div>
               </div>
             </article>
             <article class="card" data-category="Engineering" data-selected="false">
               <div class="preview" data-title="UniSelect shopping assistant">
                 <img src="assets/uniselect-film-poster.webp" width="1280" height="720" alt="A commuter at a train station opens a shopping assistant on their phone" loading="lazy" />
-                <video hidden muted playsinline preload="none" data-src="assets/uniselect-film.mp4" aria-label="UniSelect shopping assistant project film"></video>
+                <video hidden muted loop playsinline preload="none" data-src="assets/uniselect-film.mp4" aria-label="UniSelect shopping assistant project film"></video>
                 <button class="preview-toggle" type="button" aria-label="Play preview of UniSelect shopping assistant" hidden>Play</button>
               </div>
               <div>
-                <small>CityUHK · Backend lead</small>
+                <small>Shopping assistant · CityUHK Marketing</small>
                 <h3><a href="work/uniselect/">UniSelect shopping assistant</a></h3>
-                <p>A Spring Boot assistant that streams product recommendations
-                  while keeping each merchant’s data separate.</p>
-                <ul class="work-links">
-                  <li><a href="https://github.com/CHANSingYeungSunny/uniselect-agent-backend">Backend code</a></li>
-                </ul>
+                <p class="credit"><span>With Prof. Zhilin Yang</span><span class="role">Backend lead</span></p>
+                <p>I built a streaming assistant that keeps merchant data separate. The in-memory demo has 27 regression tests across customer support and shopping.</p>
+                <div class="resources">
+                  <ul class="work-links">
+                    <li><a href="https://github.com/CHANSingYeungSunny/uniselect-agent-backend">Backend code</a></li>
+                  </ul>
+                  <div class="stack"><span>Java</span><span>Spring Boot</span><span>SSE</span></div>
+                </div>
               </div>
             </article>
             <article class="card" data-category="Research" data-selected="false">
               <div class="preview" data-title="One molecule, eight representations">
                 <img src="assets/molecular-representations-film-poster.webp" width="1280" height="720" alt="A researcher compares a molecular drawing with a ball-and-stick model" loading="lazy" />
-                <video hidden muted playsinline preload="none" data-src="assets/molecular-representations-film.mp4" aria-label="Molecular representations and hydrogen-bond donor benchmark"></video>
+                <video hidden muted loop playsinline preload="none" data-src="assets/molecular-representations-film.mp4" aria-label="Molecular representations and hydrogen-bond donor benchmark"></video>
                 <button class="preview-toggle" type="button" aria-label="Play preview of One molecule, eight representations" hidden>Play</button>
               </div>
               <div>
-                <small>Independent benchmark</small>
+                <small>Molecular representations</small>
                 <h3><a href="work/molecular-representations/">One molecule, eight representations</a></h3>
-                <p>I tested how changing the way a molecule is presented affects
-                  one language model’s answers to five chemistry tasks.</p>
-                <ul class="work-links">
-                  <li><a href="https://github.com/CHANSingYeungSunny/Design-Molecule-Class">Benchmark code</a></li>
-                </ul>
+                <p class="credit"><span>Sunny Chan</span><span class="role">Independent study</span></p>
+                <p>I tested eight input formats on five tasks. On 199 molecules, the model counted hydrogen-bond donors correctly for 97.5% of images and 81.4% of SMILES strings.</p>
+                <div class="resources">
+                  <ul class="work-links">
+                    <li><a href="https://github.com/CHANSingYeungSunny/Design-Molecule-Class">Benchmark code</a></li>
+                  </ul>
+                  <div class="stack"><span>Python</span><span>RDKit</span></div>
+                </div>
               </div>
             </article>
             <article class="card" data-category="Engineering" data-selected="false">
               <div class="preview" data-title="Market data and backtesting">
                 <img src="assets/backtesting-film-poster.webp" width="1280" height="720" alt="An analyst studies two price histories in a Hong Kong office at night" loading="lazy" />
-                <video hidden muted playsinline preload="none" data-src="assets/backtesting-film.mp4" aria-label="Historical stock and market closing prices on shared trading days"></video>
+                <video hidden muted loop playsinline preload="none" data-src="assets/backtesting-film.mp4" aria-label="Historical stock and market closing prices on shared trading days"></video>
                 <button class="preview-toggle" type="button" aria-label="Play preview of Market data and backtesting" hidden>Play</button>
               </div>
               <div>
-                <small>ChainSec · Financial data</small>
+                <small>Financial data · ChainSec</small>
                 <h3><a href="work/backtesting/">Market data and backtesting</a></h3>
-                <p>I wrote Python pipelines to align financial data from
-                  different sources and evaluate portfolio returns against a
-                  common benchmark.</p>
-                <ul class="work-links">
-                  <li><a href="https://github.com/CHANSingYeungSunny/Backtesting">Backtesting code</a></li>
-                </ul>
+                <p class="credit"><span>Supervised by Dr. Yuefeng Du</span><span class="role">Junior programmer</span></p>
+                <p>I aligned stock and market prices across 382 shared trading days from January 2023 to July 2024 to compare their performance.</p>
+                <div class="resources">
+                  <ul class="work-links">
+                    <li><a href="https://github.com/CHANSingYeungSunny/Backtesting">Backtesting code</a></li>
+                  </ul>
+                  <div class="stack"><span>Python</span><span>pandas</span></div>
+                </div>
               </div>
             </article>
           </div>
         </section>
         <section class="journal" id="experience">
           <h2>Experience</h2>
-          <article class="row">
-            <span class="period"><time datetime="2026-09">Sep 2026</time> – present</span>
-            <h3>Research Assistant, AI for Science</h3>
-            <p>
-              DSAIL Laboratory, City University of Hong Kong. Molecular data
-              tools with Dr. Gang Liu.
-            </p>
-          </article>
-          <article class="row">
-            <span class="period"><time datetime="2025-03">Mar 2025</time> – present</span>
-            <h3>Final Year Project Researcher</h3>
-            <p>
-              Chan Molecular Epidemiology and Bioinformatics Group. Forecast
-              evaluation with Prof. Kei Hang Katie Chan.
-            </p>
-          </article>
-          <article class="row">
-            <span class="period"><time datetime="2026-07">Jul</time> – <time datetime="2026-08">Aug 2026</time></span>
-            <h3>AI Agent &amp; E-Commerce Platform R&amp;D Intern</h3>
-            <p>
-              CityUHK Department of Marketing. Led backend delivery for a
-              multi-tenant assistant.
-            </p>
-            <p class="reference-note"><a href="assets/cityuhk-supervisor-reference.pdf">Read Prof. Zhilin Yang’s recommendation (PDF)</a></p>
-          </article>
-          <article class="row">
-            <span class="period"><time datetime="2025-06">Jun</time> – <time datetime="2025-08">Aug 2025</time></span>
-            <h3>Software Programmer Intern</h3>
-            <p>
-              Fortune Information Technology Limited. Developed inventory
-              software for RFID-enabled medical cabinets.
-            </p>
-          </article>
-          <article class="row">
-            <span class="period"><time datetime="2024-06">Jun</time> – <time datetime="2024-08">Aug 2024</time></span>
-            <h3>Junior Programmer</h3>
-            <p>
-              ChainSec Limited. Built financial data pipelines and portfolio
-              backtests.
-            </p>
-            <p class="reference-note"><a href="assets/chainsec-supervisor-reference.pdf">Read ChainSec CEO Louis Du’s reference (PDF)</a></p>
-          </article>
+          <div class="experience-grid">
+            <article class="record">
+              <span class="org-mark dsail" aria-hidden="true"></span>
+              <div>
+                <h3><a href="https://liugangcode.github.io/dsail.html">DSAIL · CityUHK</a></h3>
+                <span class="period">Sep 2026 – present</span>
+                <p>Research Assistant, AI for Science</p>
+                <div class="record-link"><a href="work/chembridge/">ChemBridge</a></div>
+              </div>
+            </article>
+            <article class="record">
+              <span class="org-mark cityu" aria-hidden="true"></span>
+              <div>
+                <h3><a href="work/forecasting/">Chan Group · CityUHK</a></h3>
+                <span class="period">Mar 2025 – present</span>
+                <p>Final Year Project in Illness Forecasting</p>
+                <div class="record-link"><a href="work/forecasting/#results">MIFlu results</a></div>
+              </div>
+            </article>
+            <article class="record">
+              <span class="org-mark cityu" aria-hidden="true"></span>
+              <div>
+                <h3><a href="work/uniselect/">CityUHK Marketing</a></h3>
+                <span class="period">Jul – Aug 2026</span>
+                <p>AI Agent &amp; E-Commerce R&amp;D Intern</p>
+                <div class="record-link"><a href="assets/cityuhk-supervisor-reference.pdf" aria-label="Recommendation from Prof. Zhilin Yang (PDF)">Recommendation (PDF)</a></div>
+              </div>
+            </article>
+            <article class="record">
+              <span class="org-mark fit" aria-hidden="true"></span>
+              <div>
+                <h3><a href="https://www.fit.com.hk/fit/eng/about.html">Fortune Information Technology</a></h3>
+                <span class="period">Jun – Aug 2025</span>
+                <p>Software Programmer Intern</p>
+                <div class="record-link">RFID inventory software</div>
+              </div>
+            </article>
+            <article class="record">
+              <span class="org-mark chainsec" aria-hidden="true"></span>
+              <div>
+                <h3><a href="work/backtesting/">ChainSec Limited</a></h3>
+                <span class="period">Jun – Aug 2024</span>
+                <p>Junior Programmer</p>
+                <div class="record-link"><a href="assets/chainsec-supervisor-reference.pdf" aria-label="Recommendation from ChainSec CEO Louis Du (PDF)">Recommendation (PDF)</a></div>
+              </div>
+            </article>
+            <article class="record">
+              <span class="org-mark cityu" aria-hidden="true"></span>
+              <div>
+                <h3><a href="https://www.cityu.edu.hk/">City University of Hong Kong</a></h3>
+                <span class="period">Sep 2023 – Jun 2027 (expected)</span>
+                <p>B.Eng. Computer and Data Engineering</p>
+              </div>
+            </article>
+          </div>
         </section>
         <section class="journal" id="writing">
           <h2>Interviews &amp; writing</h2>
           <ul class="media-list">
-            <li><a href="https://www.youtube.com/watch?v=zS63N9NpeJs"><small>Tencent EdgeOne Developers</small>
-                <strong>DevVoice · Spark Your Edge with Agile Development</strong>
-                <span>Video interview</span></a></li>
-            <li><a href="https://www.ted.cityu.edu.hk/ted/upload/article/file/issue2_P30_Student_Perspectives_f4af32a4-2162-4471-b02d-2dae555c7dd8.pdf"><small>CityUHK Digital Learning · Issue 2</small>
-                <strong>Debugging the Digital Learning Journey</strong>
-                <span>Magazine interview · pp. 30–31</span></a></li>
-            <li><a href="work/forecasting/index.html"><small>Research note</small>
-                <strong>Revisiting the MIFlu benchmark</strong>
-                <span>Methods and results</span></a></li>
-            <li><a href="https://github.com/CHANSingYeungSunny/Design-Molecule-Class/blob/main/docs/PAPER_TO_PROJECT.md"><small>Methods note</small>
-                <strong>Comparing representations of the same molecule</strong>
-                <span>Project notes · Chinese</span></a></li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=zS63N9NpeJs">
+                <img src="assets/echoquest-podium-720.webp" width="88" height="88" alt="EchoQuest holding the first prize board at the Tencent final" loading="lazy" />
+                <div>
+                  <small>Tencent DevVoice · Video</small>
+                  <strong>Spark Your Edge with Agile Development</strong>
+                  <span>How EchoQuest turned a conservation idea into a playable game in 48 hours.</span>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.ted.cityu.edu.hk/ted/upload/article/file/issue2_P30_Student_Perspectives_f4af32a4-2162-4471-b02d-2dae555c7dd8.pdf">
+                <img src="assets/echoquest-ted-interview.webp" width="88" height="88" alt="Sunny Chan in CityUHK’s Student Perspectives interview" loading="lazy" />
+                <div>
+                  <small>CityUHK Digital Learning · Issue 2</small>
+                  <strong>Debugging the Digital Learning Journey</strong>
+                  <span>A student interview on learning through building and debugging, on pages 30–31.</span>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="work/forecasting/">
+                <img src="assets/forecast-miflu-observed-vs-predicted.webp" width="88" height="88" alt="MIFlu forecasts compared with reported illness visits" loading="lazy" />
+                <div>
+                  <small>Research note</small>
+                  <strong>Revisiting the MIFlu benchmark</strong>
+                  <span>Why a low average error can still hide a missed seasonal peak.</span>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/CHANSingYeungSunny/Design-Molecule-Class/blob/main/docs/PAPER_TO_PROJECT.md">
+                <img src="assets/molecular-representations-film-poster.webp" width="88" height="88" alt="A researcher comparing two representations of a molecule" loading="lazy" />
+                <div>
+                  <small>Methods note · 中文</small>
+                  <strong>One molecule, eight representations</strong>
+                  <span>How I kept the molecules fixed and compared eight ways to describe them.</span>
+                </div>
+              </a>
+            </li>
           </ul>
         </section>
         <section class="journal" id="awards">
-          <h2>Honours &amp; awards</h2>
-          <article class="row">
-            <time datetime="2025-09">Sep 2025</time>
-            <h3>First Prize, International Track</h3>
-            <p>
-              Tencent Cloud EdgeOne Global Game Hackathon. Team lead for
-              EchoQuest.
-            </p>
-          </article>
-          <article class="row">
-            <time datetime="2025-08">Aug 2025</time>
-            <h3>Global Top 10 Project &amp; Best EdgeOne Implementation Award</h3>
-            <p><a href="work/chant/">Chant</a> · Tencent Cloud EdgeOne Global Game Hackathon, preliminary round.</p>
-          </article>
-          <article class="row">
-            <time datetime="2026-07">Jul 2026</time>
-            <h3>Honorable Mention</h3>
-            <p>
-              Intel Cup Embedded System Design Contest. Core developer on the
-              multimodal health monitoring team.
-            </p>
-          </article>
-          <article class="row" id="bright-future-scholarship">
-            <time datetime="2025-03">Mar 2025</time>
-            <h3>Bright Future Scholarship</h3>
-            <p>
-              Bright Future Scholarships for Outstanding Engineering Students,
-              HK$42,100.
-            </p>
-            <ul class="source">
-              <li>
-                <a href="assets/bright-future-scholarship-proof.pdf">CityUHK scholarship proof (PDF)</a>
-              </li>
-              <li>
-                <a href="https://www.linkedin.com/posts/singyeungchansunny_engineering-scholarship-share-7447570086275493888-9dka/">LinkedIn scholarship post</a>
-              </li>
-            </ul>
-          </article>
+          <div class="award-head">
+            <h2>Honours &amp; awards</h2>
+            <div class="legend" aria-hidden="true"><span>Award</span><span class="scholarship">Scholarship</span></div>
+          </div>
+          <ul class="honours" id="honours-list">
+            <li>
+              <time datetime="2026-07">Jul 2026</time>
+              <h3>Honorable Mention</h3>
+              <div>Intel Cup · <a href="work/health-monitor/">Health monitoring</a></div>
+              <p>Core developer in the Intel Cup Embedded System Design Contest.</p>
+            </li>
+            <li>
+              <time datetime="2025-09">Sep 2025</time>
+              <h3>First Prize, International Track</h3>
+              <div>Tencent final · <a href="work/pokeplanet/">PokePlanet</a></div>
+              <p>I led EchoQuest in the Tencent Cloud EdgeOne Global Game Hackathon final.</p>
+            </li>
+            <li>
+              <time datetime="2025-08">Aug 2025</time>
+              <h3>Global Top 10 · Best EdgeOne Implementation</h3>
+              <div>Tencent preliminary · <a href="work/chant/">Chant</a></div>
+              <p>Our voice-controlled game received the Best EdgeOne Implementation Award.</p>
+            </li>
+            <li class="scholarship" id="bright-future-scholarship">
+              <time datetime="2025-03">Mar 2025</time>
+              <h3>Bright Future Scholarship</h3>
+              <div>HK$42,100 · <a href="assets/bright-future-scholarship-proof.pdf">PDF</a> · <a href="https://www.linkedin.com/posts/singyeungchansunny_engineering-scholarship-share-7447570086275493888-9dka/">LinkedIn</a></div>
+              <p>Bright Future Scholarships for Outstanding Engineering Students.</p>
+            </li>
+          </ul>
+          <button class="award-toggle" type="button" aria-controls="honours-list" aria-expanded="false" hidden>Show award details</button>
         </section>
       </div>
-      <script defer="" src="assets/works.js"></script>
+      <script defer="" src="assets/works.js?v=20261213sections"></script>
       <script src="assets/previews.js?v=20261213chant" defer></script>
       <script src="assets/gallery.js?v=115a74c946" defer></script>
     </main>
