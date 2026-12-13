@@ -27,7 +27,7 @@
     <meta content="#283f62" name="theme-color" />
     <link href="assets/icon.svg" rel="icon" />
     <style>img, video { max-width: 100%; height: auto; }</style>
-    <link href="assets/site.css?v=6e9e8c41ab95" rel="stylesheet" />
+    <link href="assets/site.css?v=20261213chant" rel="stylesheet" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -48,10 +48,15 @@
           },
           "sameAs": [
             "https://github.com/CHANSingYeungSunny",
-            "https://www.linkedin.com/in/singyeungchansunny/"
+            "https://www.linkedin.com/in/singyeungchansunny/",
+            "https://www.youtube.com/@%E8%BF%9B%E5%8C%96"
           ],
           "image": "https://chansingyeungsunny.github.io/assets/sunny-chan.webp",
-          "award": "First Prize, 2025 Tencent Cloud EdgeOne Global Game Hackathon (International Track), Team EchoQuest"
+          "award": [
+            "First Prize, International Track, Tencent Cloud EdgeOne Global Game Hackathon 2025 (PokePlanet)",
+            "Global Top 10 Project, Tencent Cloud EdgeOne Global Game Hackathon 2025 (Chant)",
+            "Best EdgeOne Implementation Award, Tencent Cloud EdgeOne Global Game Hackathon 2025 (Chant)"
+          ]
         }
       }
     </script>
@@ -65,7 +70,7 @@
         "alternateName": ["CHAN Sing Yeung", "Sing Yeung Chan"]
       }
     </script>
-    <link href="assets/solar.css?v=20261213mobile2" rel="stylesheet" />
+    <link href="assets/solar.css?v=20261213chant" rel="stylesheet" />
     <link rel="stylesheet" href="assets/gallery.css?v=20261213evening" />
     <link rel="stylesheet" href="assets/navigation.css?v=20261213adaptive" />
     <script src="assets/navigation.js?v=20261213adaptive" defer></script>
@@ -124,9 +129,10 @@
         </div>
         <p class="name-note"><strong lang="zh-Hant">勝利的勝，太陽的陽</strong><span>Make things that shine brighter than the sun.</span></p>
         <nav aria-label="Profile links" class="profiles">
-          <a href="mailto:minesunnya@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Email</a>
+          <a href="mailto:sychan552-c@my.cityu.edu.hk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Email</a>
           <a href="https://github.com/CHANSingYeungSunny"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg>GitHub</a>
           <a href="https://www.linkedin.com/in/singyeungchansunny/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v6m0-9v.1m4 2.9v6m0-3a2.5 2.5 0 0 1 5 0v3"/></svg>LinkedIn</a>
+          <a href="https://www.youtube.com/@%E8%BF%9B%E5%8C%96"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="1.75" y="5" width="20.5" height="14" rx="4.4"/><path fill="currentColor" stroke="none" d="M10 8.5v7l6-3.5z"/></svg>YouTube</a>
         </nav>
       </aside>
       <div class="notebook">
@@ -265,16 +271,34 @@
               <div>
                 <small>International first prize · Team lead</small>
                 <h3><a href="work/pokeplanet/">PokePlanet</a></h3>
-                <p>A 48-hour Unity game about endangered species, built with Zhai
-                  Ting and Wang Lei.</p>
+                <p>I built this Unity game about endangered species with Zhai Ting
+                  and Wang Lei in 48 hours at the Tencent hackathon final.</p>
                 <ul class="work-links">
                   <li><a href="assets/pokeplanet-gameplay.mp4">Gameplay</a></li>
                   <li><a href="https://github.com/CHANSingYeungSunny/PokePlanet-EdgeOne">Game build</a></li>
                 </ul>
               </div>
             </article>
+            <article class="card" data-category="Engineering" data-selected="true">
+              <div class="preview" data-title="Chant">
+                <img src="assets/chant-film-poster.webp" width="1280" height="720" alt="A player wearing headphones leans towards a microphone overlooking Victoria Harbour" loading="lazy" />
+                <video hidden muted playsinline preload="none" data-src="assets/chant-film.mp4" aria-label="How a spoken command triggers an action in Chant"></video>
+                <button class="preview-toggle" type="button" aria-label="Play preview of Chant" hidden>Play</button>
+              </div>
+              <div>
+                <small>Global Top 10 · Best EdgeOne Implementation Award</small>
+                <h3><a href="work/chant/">Chant</a></h3>
+                <p>For Tencent’s preliminary round, I led development of a Unity WebGL
+                  game where players race the clock by speaking commands. We deployed it
+                  worldwide on Tencent Cloud EdgeOne.</p>
+                <ul class="work-links">
+                  <li><a href="https://www.youtube.com/watch?v=cCVEwLx5mmk">Submission video</a></li>
+                  <li><a href="https://edgeone.ai/showcase/hackathon">Tencent showcase</a></li>
+                </ul>
+              </div>
+            </article>
             <article class="card" data-category="Research" data-selected="true">
-              <div class="preview preview--figure" data-title="Long-horizon illness forecasting">
+              <div class="preview" data-title="Long-horizon illness forecasting">
                 <img src="assets/forecast-benchmark-cover.webp" width="1152" height="648" alt="Benchmark pipeline for the 28-model long-horizon influenza forecasting study" loading="lazy" />
                 <video hidden muted playsinline preload="none" data-src="assets/forecasting-film.mp4" aria-label="Forecast benchmark and MIFlu result preview"></video>
                 <button class="preview-toggle" type="button" aria-label="Play preview of Long-horizon illness forecasting" hidden>Play</button>
@@ -446,6 +470,11 @@
             </p>
           </article>
           <article class="row">
+            <time datetime="2025-08">Aug 2025</time>
+            <h3>Global Top 10 Project &amp; Best EdgeOne Implementation Award</h3>
+            <p><a href="work/chant/">Chant</a> · Tencent Cloud EdgeOne Global Game Hackathon, preliminary round.</p>
+          </article>
+          <article class="row">
             <time datetime="2026-07">Jul 2026</time>
             <h3>Honorable Mention</h3>
             <p>
@@ -472,14 +501,15 @@
         </section>
       </div>
       <script defer="" src="assets/works.js"></script>
-      <script src="assets/previews.js?v=20261213evening" defer></script>
+      <script src="assets/previews.js?v=20261213chant" defer></script>
       <script src="assets/gallery.js?v=115a74c946" defer></script>
     </main>
     <footer class="wrap foot">
       <span>© 2026 CHAN Sing Yeung</span>
       <nav aria-label="Social links">
         <a href="https://github.com/CHANSingYeungSunny">GitHub</a>
-          <a href="https://www.linkedin.com/in/singyeungchansunny/">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/singyeungchansunny/">LinkedIn</a>
+        <a href="https://www.youtube.com/@%E8%BF%9B%E5%8C%96">YouTube</a>
       </nav>
     </footer>
   </body>

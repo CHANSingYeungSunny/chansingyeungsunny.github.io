@@ -11,10 +11,14 @@ for (const preview of previews) {
   const title = preview.dataset.title;
 
   function label(action) {
-    button.textContent = action;
+    const icon = action === "Play" || action === "Pause";
+    if (icon) button.dataset.state = action.toLowerCase();
+    else delete button.dataset.state;
+    button.textContent = icon ? "" : action;
     button.setAttribute("aria-label", action + " preview of " + title);
   }
 
+  label("Play");
   button.hidden = false;
   video.addEventListener("playing", () => {
     video.hidden = false;
@@ -23,6 +27,7 @@ for (const preview of previews) {
   video.addEventListener("pause", () => label("Play"));
   video.addEventListener("error", () => {
     video.hidden = true;
+    delete button.dataset.state;
     button.textContent = "Unavailable";
     button.setAttribute("aria-label", "Preview unavailable for " + title);
     button.disabled = true;

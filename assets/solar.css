@@ -144,59 +144,57 @@ body.solar {
 .preview-toggle {
   position: absolute;
   z-index: 1;
-  right: 1px;
-  bottom: 1px;
+  right: 2px;
+  bottom: 2px;
   min-height: 44px;
   min-width: 44px;
   padding: 4px 11px;
-  border: 1px solid #ffffff66;
+  border: 0;
   border-radius: 24px;
-  background: #1c263dbf;
+  background: #172541ce;
   color: white;
   font: 600 .8rem/1.4 system-ui, sans-serif;
   cursor: pointer;
 }
-.preview-toggle:is([aria-label^="Play"], [aria-label^="Pause"]) {
-  display: grid;
-  place-items: center;
-  padding: 0;
-  font-size: 0;
-  min-width: 44px;
+.preview-toggle[data-state] {
   width: 44px;
   height: 44px;
-  border: none;
+  padding: 0;
   background: transparent;
 }
-.preview-toggle:is([aria-label^="Play"], [aria-label^="Pause"])::before {
+.preview-toggle[data-state]::before,
+.preview-toggle[data-state]::after {
   content: "";
   position: absolute;
-  inset: 6px;
+  inset: 0;
+  margin: auto;
+}
+.preview-toggle[data-state]::before {
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
   background: #172541bd;
   box-shadow: 0 1px 5px #24324d26;
 }
-.preview-toggle[aria-label^="Play"]::after {
-  content: "";
-  position: relative;
-  left: 1px;
-  border: solid transparent;
-  border-width: 7px 0 7px 11px;
-  border-left-color: #fff;
+.preview-toggle[data-state="play"]::after {
+  width: 12px;
+  height: 14px;
+  background: white;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  transform: translateX(2px);
 }
-.preview-toggle[aria-label^="Pause"]::after {
-  content: "";
-  position: relative;
+.preview-toggle[data-state="pause"]::after {
   width: 4px;
   height: 12px;
   border-inline: 4px solid white;
 }
 .preview:hover .preview-toggle::before,
-.preview-toggle[aria-label^="Pause"]::before {
+.preview-toggle[data-state="pause"]::before {
   background: #655593df;
 }
-.preview--figure .preview-toggle {
-  top: 1px;
-  bottom: auto;
+.preview-toggle:focus-visible {
+  outline-offset: -3px;
+  outline-color: #978ade;
 }
 #awards .row:last-child {
   border-bottom: 0;
@@ -278,8 +276,13 @@ body.solar {
     margin: 3px 0 1px;
   }
   .solar .profiles {
-    gap: 4px 14px;
+    justify-content: space-between;
+    gap: 0 6px;
     padding: 0 0 5px;
+  }
+  .solar .profiles a {
+    gap: 4px;
+    font-size: clamp(.78rem, 3.52vw, .9rem);
   }
 }
 @media (max-width: 540px) {
@@ -290,5 +293,15 @@ body.solar {
   }
   .preview img,.preview video {
     height: 100%;
+  }
+}
+@media (max-width: 359px) {
+  .solar .profiles {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 16px;
+  }
+  .solar .profiles a {
+    font-size: .9rem;
   }
 }

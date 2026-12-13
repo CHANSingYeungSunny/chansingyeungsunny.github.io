@@ -564,6 +564,10 @@ figcaption {
   }
   .foot {
     flex-wrap: wrap;
+    gap: 8px 18px;
+  }
+  .foot nav {
+    gap: 15px;
   }
   .page {
     padding: 26px 0 38px;
