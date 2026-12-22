@@ -459,6 +459,33 @@ td {
 .page figure {
   margin: 20px 0;
 }
+.mol-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0 8px;
+}
+.mol-gallery figure {
+  margin: 0;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+}
+.mol-gallery img {
+  width: 100%;
+  height: auto;
+  background: #fff;
+}
+.mol-gallery figcaption {
+  margin: 6px 0 0;
+  text-align: center;
+}
+@media (max-width: 640px) {
+  .mol-gallery {
+    grid-template-columns: 1fr;
+  }
+}
 .caption,
 figcaption {
   margin: 5px 0 14px;

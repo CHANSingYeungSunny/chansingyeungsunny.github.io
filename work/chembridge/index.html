@@ -24,13 +24,13 @@
       property="og:url"
     />
     <meta
-      content="https://chansingyeungsunny.github.io/assets/sunny-chan.webp"
+      content="https://chansingyeungsunny.github.io/assets/chembridge-esol-gallery.jpg"
       property="og:image"
     />
     <meta content="#283f62" name="theme-color" />
     <link href="../../assets/icon.svg" rel="icon" />
     <style>img, video { max-width: 100%; height: auto; }</style>
-    <link href="../../assets/site.css?v=20261213chant" rel="stylesheet" />
+    <link href="../../assets/site.css?v=20261223figures" rel="stylesheet" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -100,6 +100,52 @@
           <source src="../../assets/chembridge-film.mp4" type="video/mp4" />
         </video>
         <p class="caption">In the Streamlit demo, I choose export formats, inspect the ESOL structure gallery and check the BBBP error log.</p>
+        <h2>Real conversion screens</h2>
+        <figure>
+          <img
+            alt="ChemBridge Streamlit gallery after converting all 1,128 ESOL structures"
+            height="720"
+            loading="lazy"
+            src="../../assets/chembridge-esol-gallery.jpg"
+            width="1280"
+          />
+          <figcaption>A recorded ChemBridge run converted all 1,128 ESOL records and rendered the structure gallery. The interface still shows a leftover detection message after the successful conversion.</figcaption>
+        </figure>
+        <figure>
+          <img
+            alt="ChemBridge table of converted ESOL records with SMILES, formula and molecular descriptors"
+            height="720"
+            loading="lazy"
+            src="../../assets/chembridge-esol-table.jpg"
+            width="1280"
+          />
+          <figcaption>The same run lists each converted structure with SMILES, formula and calculated descriptors.</figcaption>
+        </figure>
+        <figure>
+          <img
+            alt="ChemBridge export settings showing CSV, JSON, SMILES, SDF, MOL, PNG, SVG, InChI and SELFIES"
+            height="720"
+            loading="lazy"
+            src="../../assets/chembridge-ui-formats.png"
+            width="1280"
+          />
+          <figcaption>The Streamlit interface lists the export formats a researcher can request from one input file.</figcaption>
+        </figure>
+        <div class="mol-gallery">
+          <figure>
+            <img alt="RDKit drawing of ethanol exported by ChemBridge" height="300" loading="lazy" src="../../assets/chembridge-mol-ethanol.png" width="400" />
+            <figcaption>Ethanol</figcaption>
+          </figure>
+          <figure>
+            <img alt="RDKit drawing of aspirin exported by ChemBridge" height="300" loading="lazy" src="../../assets/chembridge-mol-aspirin.png" width="400" />
+            <figcaption>Aspirin</figcaption>
+          </figure>
+          <figure>
+            <img alt="RDKit drawing of L-alanine exported by ChemBridge" height="300" loading="lazy" src="../../assets/chembridge-mol-alanine.png" width="400" />
+            <figcaption>L-alanine</figcaption>
+          </figure>
+        </div>
+        <p class="caption">These structure drawings come from ChemBridge’s RDKit export, not from a separate illustration.</p>
         <h2>How it works</h2>
         <p>
           A researcher can pass a table or structure file to the command line or

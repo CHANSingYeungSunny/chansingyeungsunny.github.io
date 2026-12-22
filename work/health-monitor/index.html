@@ -27,13 +27,13 @@
       property="og:url"
     />
     <meta
-      content="https://chansingyeungsunny.github.io/assets/sunny-chan.webp"
+      content="https://chansingyeungsunny.github.io/assets/intel-dashboard.webp"
       property="og:image"
     />
     <meta content="#283f62" name="theme-color" />
     <link href="../../assets/icon.svg" rel="icon" />
     <style>img, video { max-width: 100%; height: auto; }</style>
-    <link href="../../assets/site.css?v=20261213chant" rel="stylesheet" />
+    <link href="../../assets/site.css?v=20261223figures" rel="stylesheet" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -108,6 +108,26 @@
           Transformer fuses those features for a three-class prediction. The dashboard
           simulator replays predictions into the FastAPI agent service.
         </p>
+        <figure>
+          <img
+            alt="Prototype dashboard showing an unhealthy state, elevated heart rate and sensor warnings"
+            height="720"
+            loading="lazy"
+            src="../../assets/intel-dashboard.webp"
+            width="1280"
+          />
+          <figcaption>The prototype dashboard replays multimodal observations and shows health status with sensor alerts.</figcaption>
+        </figure>
+        <figure>
+          <img
+            alt="Fusion-layer confusion matrix comparing healthy and symptomatic or unhealthy predictions"
+            height="480"
+            loading="lazy"
+            src="../../assets/health-monitor-fusion-matrix.png"
+            width="640"
+          />
+          <figcaption>Confusion matrix from the fusion-layer evaluation run stored with the project outputs.</figcaption>
+        </figure>
         <h2>What the agent layer does</h2>
         <p>
           The coordinator wraps the single-agent baseline, runs anomaly and trend
